@@ -1,5 +1,3 @@
-## Installation
-
 Just clone the repository:
 
 ```sh
