@@ -1,0 +1,17 @@
+=pod
+
+You can use (R)?ex to manage your local tasks like compiling, bundling, managing services, and much more.
+
+Here is a simple example:
+
+ use Rex::Commands::Run;
+ 
+ desc "Build App";
+ task "build", sub {
+     run "make";
+ };
+    
+ desc "Run App";
+ task "run", sub {
+     run "./myapp";
+ };
