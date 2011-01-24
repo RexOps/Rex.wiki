@@ -1,0 +1,14 @@
+=pod
+
+If you want to provide some parameter for your task, you can easily do it this way.
+
+ desc "Add a new user";
+ task "useradd", "server1", "server2", sub {
+    my ($params) = @_;
+    run "useradd -m " . $params->{'username'};
+    run "echo " . $params->{'username'} . ":" . $params->{'password'} ." |chpasswd"; 
+ }; 
+
+And call it:
+
+ rex useradd --username=user1 --password=securepw
