@@ -1,0 +1,53 @@
+=pod
+
+To transparently manage your Filesystem you can require the (R)?ex Module I<Rex::Commands::Fs>.
+
+Right now you can do the following things:
+
+=over 4
+
+=item *
+
+Create a directory
+
+=item *
+
+Remove an (empty) directory
+
+=item *
+
+Unlink files
+
+=item *
+
+List files in a directory
+
+=back
+
+ use Rex::Commands::Fs;
+
+ user "myuser";
+ password "mypass";
+
+ desc "create temp directory";
+ task "my-own-tmp", "server1", "server2", sub {
+    mkd "/tmp/my-very-own-tmp";
+ };
+
+ desc "remove temp directory";
+ task "rm-my-own-tmp", "server1", "server2", sub {
+    rd "/tmp/my-very-own-tmp";
+ };
+
+ desc "remove /etc/passwd";
+ task "harhar", "server1", "server2", sub {
+    print "You don't want to do this!\n";
+    rm "/etc/passwd";
+ };
+
+ desc "list files in /etc";
+ task "lsetc", "server1", "server2", sub {
+    for my $file (list_files("/etc")) {
+       print "> $file\n";
+    }
+ };
