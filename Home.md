@@ -9,4 +9,5 @@ Welcome to the -R--ex wiki!
 * [[Up-/Download|FunctionUploadDownload]]
 
 ## Examples
-[[Running Local|Local]]
+* [[Running Local|Local]]
+* [[Custom parameter for a task|TaskParameter]]
