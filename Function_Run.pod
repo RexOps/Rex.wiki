@@ -1,0 +1,13 @@
+=pod
+
+To execute a command transparent local or remote you can require the (R)?ex Module I<Rex::Commands::Run>.
+
+ use Rex::Commands::Run;
+
+ user "myuser";
+ password "mypass";
+
+ desc "Show me the uptime";
+ task "uptime", "server1", "server2", sub {
+    run "uptime";
+ };
