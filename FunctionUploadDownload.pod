@@ -1,0 +1,19 @@
+=pod
+
+You can even up- and download files from your servers. Just require the (R)?ex Module I<Rex::Commands::Upload> or I<Rex::Commands::Download>.
+
+ use Rex::Commands::Upload;
+ use Rex::Commands::Download;
+
+ user "myuser";
+ password "mypass";
+
+ desc "Upload package";
+ task "upload", "server1", "server2", sub {
+    upload "my-package.tar.gz", "/var/www/localhost/my-package.tar.gz";
+ };
+
+ desc "Download syslog";
+ task "syslog", "server1", sub {
+    download "/var/log/syslog", "/tmp/syslog";
+ };
