@@ -1,0 +1,13 @@
+=pod
+
+If you have multiple servers you just want to group them. So you don't have to add each server to your task.
+
+ user "myuser";
+ public_key "/path/to/my/pulibc.key";
+ private_key "/path/to/my/private.key";
+ 
+ group "frontend" => "server1", "server2", "server3";
+
+ task "uname", group => "frontend", sub {
+     run "uname";
+ };
