@@ -2,6 +2,7 @@ Welcome to the (R)?ex wiki!
 
 ## Get started
 * [[Installation]]
+* [[Login to a remote system|Login]]
 
 ## Buildin Functions
 * [[Run Command|FunctionRun]]
