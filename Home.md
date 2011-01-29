@@ -1,6 +1,6 @@
 Welcome to the (R)?ex wiki!
 
-Rex is a tool to ease the execution of commands on multiple remote servers.
+(R)?ex is a tool to ease the execution of commands on multiple remote servers.
 
 You can define small tasks, chain tasks to batches, link them with servers or server groups and execute them easily in your terminal.
 
