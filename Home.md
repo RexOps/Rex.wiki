@@ -2,7 +2,6 @@ Welcome to the (R)?ex wiki!
 
 ## Get started
 * [[Installation]]
-* [[Installation on Debian|DebianInstall]]
 * [[Login to a remote system|Login]]
 
 ## Buildin Functions
