@@ -32,4 +32,8 @@ Webinterface
 
 Command execution over a publish/subscribe service
 
+=item *
+
+Windows support
+
 =back
