@@ -1,0 +1,35 @@
+=pod
+
+This Roadmap is subject to change.
+
+=head2 0.2
+
+=over 4
+
+=item *
+
+Parallel processing
+
+=item *
+
+Subversion and GIT support
+
+=item *
+
+Better Error Handling
+
+=back
+
+=head2 Ideas
+
+=over 4
+
+=item *
+
+Webinterface
+
+=item *
+
+Command execution over a publish/subscribe service
+
+=back
