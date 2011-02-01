@@ -1,4 +1,4 @@
-Welcome to the (R)?ex wiki!
+Welcome to the (R)?ex wiki! 
 
 (R)?ex is a tool to ease the execution of commands on multiple remote servers.
 
