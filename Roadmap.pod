@@ -52,6 +52,17 @@ remove directory recursive
 
 =back
 
+=head2 0.3
+
+=over 4
+
+=item *
+
+rsync interface
+
+
+=back
+
 =head2 Ideas
 
 =over 4
