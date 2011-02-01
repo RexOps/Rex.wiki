@@ -1,0 +1,77 @@
+=pod
+
+These functions are new in (R)?ex Version 0.2.
+
+=head2 Filesystem
+
+=over 4
+
+=item *
+
+B<stat($file)>
+
+Returns an Hash with the following entries:
+
+=over 4
+
+=item *
+
+uid - User-ID
+
+=item *
+
+gid - Group-ID
+
+=item *
+
+mode - Permissions
+
+=item *
+
+mtime - Last modified time
+
+=item *
+
+atime - Last access time
+
+=item *
+
+size - Filesize
+
+=item *
+
+name - Filename
+
+=back
+
+=item *
+
+B<is_file($file)>
+
+Returns true (1) if $file is a file.
+
+=item *
+
+B<is_dir($dir)>
+
+Returns true (1) if $dir is a directory.
+
+=item *
+
+B<is_readable($file)>
+
+Returns true (1) if $file is readable.
+
+=item *
+
+B<is_writable($file)>
+
+Returns true (1) if $file is writable.
+
+=item *
+
+B<is_writeable($file)>
+
+Is an alias for is_writable($file).
+
+=back
