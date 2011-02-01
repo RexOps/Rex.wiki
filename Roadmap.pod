@@ -60,6 +60,9 @@ remove directory recursive
 
 rsync interface
 
+=item *
+
+ability to call tasks from other tasks
 
 =back
 
