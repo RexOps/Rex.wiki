@@ -18,6 +18,38 @@ Subversion and GIT support
 
 Better Error Handling
 
+=item *
+
+Support more Filesystem operations. Like:
+
+=over 4
+
+=item *
+
+is_file()
+
+=item *
+
+is_dir()
+
+=item *
+
+is_readable()
+
+=item *
+
+is_writeable()
+
+=item *
+
+stat()
+
+=item *
+
+...
+
+=back
+
 =back
 
 =head2 Ideas
