@@ -34,11 +34,11 @@ is_dir() [done]
 
 =item *
 
-is_readable()
+is_readable() [done]
 
 =item *
 
-is_writeable()
+is_writeable() [done]
 
 =item *
 
