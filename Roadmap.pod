@@ -8,7 +8,7 @@ This Roadmap is subject to change.
 
 =item *
 
-Parallel processing
+Parallel processing (ongoing)
 
 =item *
 
@@ -20,17 +20,17 @@ Better Error Handling
 
 =item *
 
-Support more Filesystem operations. Like:
+Support more Filesystem operations.
 
 =over 4
 
 =item *
 
-is_file()
+is_file() [done]
 
 =item *
 
-is_dir()
+is_dir() [done]
 
 =item *
 
@@ -42,11 +42,11 @@ is_writeable()
 
 =item *
 
-stat()
+stat() [done]
 
 =item *
 
-...
+remove directory recursive
 
 =back
 
