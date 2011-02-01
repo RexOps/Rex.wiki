@@ -1,0 +1,18 @@
+=pod
+
+If you want to chain tasks you can do this with a feature called I<Batch>.
+
+ task "task1", sub {
+     # do something
+ };
+ 
+ task "task2", "server1", "server2", sub {
+     # do something else
+ };
+ 
+ desc "Do task1 & task2";
+ batch "everything" => "task1", "task2";
+
+No you can execute the batch I<everything> with the "-b" option.
+
+ rex -b everything
