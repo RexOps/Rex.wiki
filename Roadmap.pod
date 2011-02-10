@@ -76,7 +76,7 @@ Webinterface
 
 =item *
 
-Command execution over a publish/subscribe service
+Command execution over a publish/subscribe service or over IRC.
 
 =item *
 
