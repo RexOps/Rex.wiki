@@ -2,6 +2,18 @@
 
 These functions are new in (R)?ex Version 0.2.
 
+=head2 Rex
+
+=over 4
+
+=item *
+
+B<parallelism>
+
+Configure the parallelism of server running one task at the same time.
+
+=back
+
 =head2 Filesystem
 
 =over 4
