@@ -10,7 +10,7 @@ These functions are new in (R)?ex Version 0.2.
 
 B<parallelism>
 
-Configure the parallelism of server running one task at the same time.
+Configure the parallelism of servers running one task at the same time.
 
 =back
 
