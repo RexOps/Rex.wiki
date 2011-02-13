@@ -8,7 +8,7 @@ This Roadmap is subject to change.
 
 =item *
 
-Parallel processing (ongoing)
+Parallel processing [done]
 
 =item *
 
