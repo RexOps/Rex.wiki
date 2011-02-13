@@ -64,6 +64,10 @@ rsync interface
 
 ability to call tasks from other tasks
 
+=item *
+
+command to create a default skeleton I<Rexfile> for your project.
+
 =back
 
 =head2 Ideas
@@ -81,5 +85,29 @@ Command execution over a publish/subscribe service or over IRC.
 =item *
 
 Windows support
+
+=item *
+
+Database management
+
+=over 4
+
+=item *
+
+Update DDL
+
+=item *
+
+Rollback DDL
+
+=item *
+
+Manage Users
+
+=item *
+
+Manage Permissions
+
+=back
 
 =back
