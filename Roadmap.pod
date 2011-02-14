@@ -46,7 +46,7 @@ stat() [done]
 
 =item *
 
-remove directory recursive
+remove directory recursive [done]
 
 =back
 
