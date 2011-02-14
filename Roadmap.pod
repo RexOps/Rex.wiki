@@ -16,7 +16,7 @@ Subversion and GIT support
 
 =item *
 
-Better Error Handling
+Better Error Handling [done]
 
 =item *
 
