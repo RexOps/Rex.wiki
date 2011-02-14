@@ -12,6 +12,18 @@ B<parallelism>
 
 Configure the parallelism of servers running one task at the same time.
 
+=item *
+
+B<Error handling>
+
+Now every command should I<die> if it fails.
+
+=item *
+
+B<run>
+
+Now I<$?> gets populated with the commands return code.
+
 =back
 
 =head2 Filesystem
