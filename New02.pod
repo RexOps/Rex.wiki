@@ -86,4 +86,10 @@ B<is_writeable($file)>
 
 Is an alias for is_writable($file).
 
+=item *
+
+B<readlink($path)>
+
+Returns the link target if $path is a symlink.
+
 =back
