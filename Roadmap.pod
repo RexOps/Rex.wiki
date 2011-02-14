@@ -68,6 +68,14 @@ ability to call tasks from other tasks
 
 command to create a default skeleton I<Rexfile> for your project.
 
+=item *
+
+Logging to syslog or file
+
+=item *
+
+Debug Mode
+
 =back
 
 =head2 Ideas
