@@ -12,10 +12,6 @@ Parallel processing [done]
 
 =item *
 
-Subversion and GIT support
-
-=item *
-
 Better Error Handling [done]
 
 =item *
@@ -55,6 +51,10 @@ remove directory recursive [done]
 =head2 0.3
 
 =over 4
+
+=item *
+
+Subversion and GIT support
 
 =item *
 
