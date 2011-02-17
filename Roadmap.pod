@@ -2,52 +2,6 @@
 
 This Roadmap is subject to change.
 
-=head2 0.2
-
-=over 4
-
-=item *
-
-Parallel processing [done]
-
-=item *
-
-Better Error Handling [done]
-
-=item *
-
-Support more Filesystem operations.
-
-=over 4
-
-=item *
-
-is_file() [done]
-
-=item *
-
-is_dir() [done]
-
-=item *
-
-is_readable() [done]
-
-=item *
-
-is_writeable() [done]
-
-=item *
-
-stat() [done]
-
-=item *
-
-remove directory recursive [done]
-
-=back
-
-=back
-
 =head2 0.3
 
 =over 4
