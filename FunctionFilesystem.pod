@@ -31,18 +31,18 @@ List files in a directory
 
  desc "create temp directory";
  task "my-own-tmp", "server1", "server2", sub {
-    mkd "/tmp/my-very-own-tmp";
+    mkdir "/tmp/my-very-own-tmp";
  };
 
  desc "remove temp directory";
  task "rm-my-own-tmp", "server1", "server2", sub {
-    rd "/tmp/my-very-own-tmp";
+    rmdir "/tmp/my-very-own-tmp";
  };
 
  desc "remove /etc/passwd";
  task "harhar", "server1", "server2", sub {
     print "You don't want to do this!\n";
-    rm "/etc/passwd";
+    unlink "/etc/passwd";
  };
 
  desc "list files in /etc";
