@@ -30,6 +30,10 @@ Logging to syslog or file
 
 Debug Mode
 
+=item *
+
+Support for FreBSD 
+
 =back
 
 =head2 Ideas
