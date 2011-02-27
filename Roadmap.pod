@@ -32,7 +32,7 @@ Debug Mode
 
 =item *
 
-Support for FreBSD 
+Support for FreeBSD 
 
 =back
 
