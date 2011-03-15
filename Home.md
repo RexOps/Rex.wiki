@@ -22,6 +22,9 @@ You can define small tasks, chain tasks to batches, link them with servers or se
 * [[Running Local|Local]]
 * [[Custom parameter for a task|TaskParameter]]
 
+## Get help
+* Just join #rex on freenode.
+
 ## Development
 * [[Roadmap|Roadmap]]
 * [[New in 0.2|New02]]
