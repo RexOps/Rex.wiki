@@ -23,7 +23,7 @@ You can define small tasks, chain tasks to batches, link them with servers or se
 * [[Custom parameter for a task|TaskParameter]]
 
 ## Get help
-* Just join #rex on freenode.
+* Just join #rex on freenode
 
 ## Development
 * [[Roadmap|Roadmap]]
