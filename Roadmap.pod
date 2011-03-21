@@ -80,4 +80,8 @@ Manage Permissions
 
 Subversion and GIT support (will be a separate module)
 
+=item *
+
+Add an API to integrate Rex in your own projects
+
 =back
