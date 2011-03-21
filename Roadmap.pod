@@ -74,13 +74,10 @@ Manage Users
 
 Manage Permissions
 
+=back
+
 =item *
 
 Subversion and GIT support (will be a separate module)
-
-=back
-
-
-
 
 =back
