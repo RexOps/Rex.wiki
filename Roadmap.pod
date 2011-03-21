@@ -8,7 +8,7 @@ This Roadmap is subject to change.
 
 =item *
 
-Subversion and GIT support
+Run commands directly from command line
 
 =item *
 
@@ -74,6 +74,13 @@ Manage Users
 
 Manage Permissions
 
+=item *
+
+Subversion and GIT support (will be a separate module)
+
 =back
+
+
+
 
 =back
