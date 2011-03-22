@@ -28,4 +28,5 @@ You can define small tasks, chain tasks to batches, link them with servers or se
 
 ## Development
 * [[Roadmap|Roadmap]]
+* [[New in 0.3|New03]]
 * [[New in 0.2|New02]]
