@@ -39,4 +39,21 @@ or
     run "uname -a";
  };
 
+=item *
+
+B<Call Tasks from other tasks>
+
+Now you can call tasks from other tasks.
+
+Example:
+
+ task "hostname", "server1", "server2", sub {
+    run "hostname";
+    &uname;
+ };
+
+ task "uname", "server1", "server2", sub {
+    run "uname -a";
+ };
+
 =back
