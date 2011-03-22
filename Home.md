@@ -24,6 +24,7 @@ You can define small tasks, chain tasks to batches, link them with servers or se
 
 ## Get help
 * Just join #rex on freenode
+* If you have some suggestions how to improve (R)?ex, just post an issue.
 
 ## Development
 * [[Roadmap|Roadmap]]
