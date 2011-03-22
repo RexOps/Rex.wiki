@@ -10,9 +10,18 @@ These functions are new in (R)?ex Version 0.3.
 
 B<Run Command from Command-Line>
 
-Example: rex -e "run 'hostname'" -H "www01 www02 www03" -u root -p password
+Example: 
 
- 
+ rex -e "run 'hostname'" -H "www01 www02 www03" -u root -p password
+
+or with serverranges
+
+ rex -e "run 'hostname'" -H "www[01..10]" -u root -p password
+
+or if you only want to get the hostname from every 3rd server
+
+ rex -e "run 'hostname'" -H "www[01..10/3]" -u root -p password
+
 =item *
 
 B<Server-Ranges>
