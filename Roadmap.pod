@@ -8,7 +8,11 @@ This Roadmap is subject to change.
 
 =item *
 
-Run commands directly from command line
+Run commands directly from command line [done]
+
+=item *
+
+Serverranges (group "backend" => "be[01..40]";) [done]
 
 =item *
 
@@ -16,7 +20,7 @@ rsync interface
 
 =item *
 
-ability to call tasks from other tasks
+ability to call tasks from other tasks [done]
 
 =item *
 
