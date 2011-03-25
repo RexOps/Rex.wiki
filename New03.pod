@@ -16,7 +16,7 @@ There is a new command line switch "-d" for debugging.
 
 B<Logging>
 
-Now you can define a logging.
+Now you can define a logging destination.
 
 Log to a file:
 
