@@ -50,10 +50,18 @@ Package Support for some major linux distributions (Debian/Ubuntu, CentOS/Fedora
 
 For example:
 
- package "apache2" => {
+ install package => "apache2" => {
     ensure => 'installed',
     version => '>2.2.15',
  };
+
+Or "installing" a file:
+
+ install file => "/etc/apache2/httpd.conf" => {
+    source    => "https://my-file-server/etc/apache2/httpd.conf",
+    on_change => service restart => "apache2"
+ };
+
 
 =item *
 
