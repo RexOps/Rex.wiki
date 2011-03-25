@@ -8,6 +8,20 @@ These functions are new in (R)?ex Version 0.3.
 
 =item *
 
+B<Logging>
+
+Now you can define a logging.
+
+Log to a file:
+
+ logging to_file => 'rex.log';
+
+Log to syslog:
+
+ logging to_syslog => 'local0';
+
+=item *
+
 B<Run Command from Command-Line>
 
 Example: 
