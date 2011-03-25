@@ -4,7 +4,7 @@
 
 Just clone the repository:
 
- git clone https://github.com/krimdomu/-R--ex.git rex
+ git clone https://github.com/krimdomu/Rex.git rex
  cd rex
  perl Makefile.PL
  make
