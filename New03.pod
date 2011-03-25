@@ -8,6 +8,12 @@ These functions are new in (R)?ex Version 0.3.
 
 =item *
 
+B<debug mode>
+
+There is a new command line switch "-d" for debugging.
+
+=item *
+
 B<Logging>
 
 Now you can define a logging.
