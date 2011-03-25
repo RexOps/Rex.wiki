@@ -40,6 +40,47 @@ RPM Packages for CentOS, Fedora and OpenSuSE.
 
 =back
 
+=head2 0.4
+
+=item *
+
+Package Support for some major linux distributions (Debian/Ubuntu, CentOS/Fedora, SuSE)
+
+For example:
+
+ package "apache2" => {
+    ensure => 'installed',
+    version => '>2.2.15',
+ };
+
+=item *
+
+Support for Packagerepositories (apt, yum, zephyr)
+
+For example:
+
+ repository add => "gitco" => {
+    url => 'http://www.gitco.de/linux/x86_64/debian',
+ };
+
+ repository remove => "gitco";
+
+=item *
+
+Service Management (init-scripts)
+
+For example:
+
+ service restart => "apache2";
+
+ service stop => "apache2";
+
+ service status => "apache2";
+
+ if( service( status => "apache2" ) == $NOT_RUNNING ) {
+    service start => "apache2";
+ }
+
 =head2 Ideas
 
 =over 4
