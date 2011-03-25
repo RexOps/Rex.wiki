@@ -57,7 +57,7 @@ For example:
 
 =item *
 
-Support for Packagerepositories (apt, yum, zephyr)
+Support for Packagerepositories (apt, yum)
 
 For example:
 
