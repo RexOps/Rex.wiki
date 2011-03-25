@@ -28,11 +28,11 @@ command to create a default skeleton I<Rexfile> for your project.
 
 =item *
 
-Logging to syslog or file
+Logging to syslog or file [done]
 
 =item *
 
-Debug Mode
+Debug Mode [done]
 
 =item *
 
