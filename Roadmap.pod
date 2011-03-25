@@ -42,6 +42,8 @@ RPM Packages for CentOS, Fedora and OpenSuSE.
 
 =head2 0.4
 
+=over 4
+
 =item *
 
 Package Support for some major linux distributions (Debian/Ubuntu, CentOS/Fedora, SuSE)
@@ -80,6 +82,8 @@ For example:
  if( service( status => "apache2" ) == $NOT_RUNNING ) {
     service start => "apache2";
  }
+
+=back
 
 =head2 Ideas
 
