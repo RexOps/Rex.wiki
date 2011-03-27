@@ -96,3 +96,17 @@ Example:
  };
 
 =back
+
+=head2 rexify
+
+=over 4
+
+=item *
+
+A simple command to create a Rexfile skeleton.
+
+ rexify ProjectName
+
+This will create a I<Rexfile> and file I<lib/Rex/ProjectName.pm> where you can define your Tasks.
+
+=back
