@@ -8,6 +8,25 @@ These functions are new in (R)?ex Version 0.3. 0.3 is currently in active develo
 
 =item *
 
+B<rsync interface>
+
+A simple rsync interface is now available. To use it, you need the Perl Module L<Expect>.
+
+ use Rex::Commands::Rsync;
+ 
+ desc "Sync /etc";
+ task "etc", "server1", "server2", "server3", sub {
+    sync "/filestore/public/etc", "/etc";
+ };
+
+Or, if you want to sync a remote directory to a local one
+
+ task "get-logs", "server", sub {
+     sync "/var/log", "/tmp/logs", { download => 1 };
+ };
+
+=item *
+
 B<debug mode>
 
 There is a new command line switch "-d" for debugging.
