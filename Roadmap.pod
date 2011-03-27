@@ -24,7 +24,7 @@ ability to call tasks from other tasks [done]
 
 =item *
 
-command to create a default skeleton I<Rexfile> for your project.
+command to create a default skeleton I<Rexfile> for your project. [done]
 
 =item *
 
