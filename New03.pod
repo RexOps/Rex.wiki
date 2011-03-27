@@ -1,6 +1,6 @@
 =pod
 
-These functions are new in (R)?ex Version 0.3. 0.3 is currently in active development. These items are available in the master branch.
+These functions are new in (R)?ex Version 0.3. 
 
 =head2 Rex
 
