@@ -141,4 +141,8 @@ Subversion and GIT support (will be a separate module)
 
 Add an API to integrate Rex in your own projects
 
+=item *
+
+Interface to File download/upload via http(s)
+
 =back
