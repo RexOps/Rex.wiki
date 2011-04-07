@@ -2,47 +2,14 @@
 
 This Roadmap is subject to change.
 
-=head2 0.3
-
-=over 4
-
-=item *
-
-Run commands directly from command line [done]
-
-=item *
-
-Serverranges (group "backend" => "be[01..40]";) [done]
-
-=item *
-
-rsync interface [done]
-
-=item *
-
-ability to call tasks from other tasks [done]
-
-=item *
-
-command to create a default skeleton I<Rexfile> for your project. [done]
-
-=item *
-
-Logging to syslog or file [done]
-
-=item *
-
-Debug Mode [done]
-
-=item *
-
-RPM Packages for CentOS, Fedora and OpenSuSE.
-
-=back
 
 =head2 0.4
 
 =over 4
+
+=item *
+
+Hardware and Configuration gathering. [done]
 
 =item *
 
