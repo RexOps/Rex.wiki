@@ -76,7 +76,7 @@ Will produce the following example output:
 
 =item *
 
-Install Packages
+B<Install Packages>
 
 Support for apt, yum and zypper (OpenSuSE)
 
