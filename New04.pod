@@ -73,6 +73,50 @@ Will produce the following example output:
                     }
         };
 
+
+=item *
+
+Install Packages
+
+Support for apt, yum and zypper (OpenSuSE)
+
+Example:
+
+ # include for ,,install'' Function
+ use Rex::Commands::Pkg;
+
+ # include for ,,operating_system_is'' Function
+ use Rex::Commands::Gather;
+
+ user "root";
+ 
+ private_key "/Users/jan/.ssh/id_rsa";
+ public_key  "/Users/jan/.ssh/is_rsa.pub";
+
+ # group servers
+ group "test" => "debian01", "centos01", "suse01";
+
+ # run tasks in parallel
+ parallelism 2;
+
+ desc "Prepare System";
+ task "prepare", group => "test", sub {
+
+    # check if operating system is CentOS, because on CentOS vim is 
+    # available through the package "vim-enhanced".
+    if (operating_system_is("CentOS")) {
+        install package => "vim-enhanced";
+    }
+    else {
+        install package => "vim";
+    }
+
+    install package => "mc";
+
+ };
+
+This Task will install I<vim> and I<mc> on all the 3 systems.
+
 =back
 
 
