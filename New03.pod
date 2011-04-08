@@ -88,7 +88,7 @@ Example:
 
  task "hostname", "server1", "server2", sub {
     run "hostname";
-    &uname;
+    do_task "uname";
  };
 
  task "uname", "server1", "server2", sub {
