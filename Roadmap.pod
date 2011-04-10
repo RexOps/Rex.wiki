@@ -13,38 +13,25 @@ Hardware and Configuration gathering. [done]
 
 =item *
 
-Package Support for some major linux distributions (Debian/Ubuntu, CentOS/Fedora, SuSE)
+Package Support for some major linux distributions (Debian/Ubuntu, CentOS/Fedora, SuSE) [done]
 
 For example:
 
  install package => "apache2" => {
-    ensure => 'installed',
-    version => '>2.2.15',
+    version => '2.2.15',
  };
 
 Or "installing" a file:
 
  install file => "/etc/apache2/httpd.conf" => {
-    source    => "https://my-file-server/etc/apache2/httpd.conf",
+    source    => "/export/config-files/etc/httpd/httpd.conf",
     on_change => service restart => "apache2"
  };
 
 
 =item *
 
-Support for Packagerepositories (apt, yum)
-
-For example:
-
- repository add => "gitco" => {
-    url => 'http://www.gitco.de/linux/x86_64/debian',
- };
-
- repository remove => "gitco";
-
-=item *
-
-Service Management (init-scripts)
+Service Management (init-scripts) [done]
 
 For example:
 
@@ -54,7 +41,7 @@ For example:
 
  service status => "apache2";
 
- if( service( status => "apache2" ) == $NOT_RUNNING ) {
+ unless( service( status => "apache2" ) ) {
     service start => "apache2";
  }
 
