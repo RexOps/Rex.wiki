@@ -3,51 +3,21 @@
 This Roadmap is subject to change.
 
 
-=head2 0.4
+=head2 0.5
 
 =over 4
 
 =item *
 
-Documentation
+Testing
 
 =item *
 
-Hardware and Configuration gathering. [done]
+Kernel Module Management
 
 =item *
 
-Package Support for some major linux distributions (Debian/Ubuntu, CentOS/Fedora, SuSE) [done]
-
-For example:
-
- install package => "apache2" => {
-    version => '2.2.15',
- };
-
-Or "installing" a file:
-
- install file => "/etc/apache2/httpd.conf" => {
-    source    => "/export/config-files/etc/httpd/httpd.conf",
-    on_change => service restart => "apache2"
- };
-
-
-=item *
-
-Service Management (init-scripts) [done]
-
-For example:
-
- service restart => "apache2";
-
- service stop => "apache2";
-
- service status => "apache2";
-
- unless( service( status => "apache2" ) ) {
-    service start => "apache2";
- }
+LibVirt Support
 
 =back
 
