@@ -13,7 +13,11 @@ Testing
 
 =item *
 
-Kernel Module Management
+Kernel Module Management [done]
+
+=item *
+
+Timezone Management
 
 =item *
 
