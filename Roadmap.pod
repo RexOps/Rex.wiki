@@ -3,17 +3,13 @@
 This Roadmap is subject to change.
 
 
-=head2 0.5
+=head2 0.6
 
 =over 4
 
 =item *
 
-Testing
-
-=item *
-
-Kernel Module Management [done]
+Client/Server Architecture
 
 =item *
 
@@ -21,7 +17,7 @@ Timezone Management
 
 =item *
 
-LibVirt Support
+More Database Functions
 
 =back
 
