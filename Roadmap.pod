@@ -3,21 +3,25 @@
 This Roadmap is subject to change.
 
 
-=head2 0.6
+=head2 0.7
 
 =over 4
 
 =item *
 
-Client/Server Architecture
+Support for adding and removing of services from the runlevel
 
 =item *
 
-Timezone Management
+support mageia urpm*
 
 =item *
 
-More Database Functions
+short for all filesystem commands
+
+=item *
+
+SSH Key rollout for user
 
 =back
 
