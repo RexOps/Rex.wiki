@@ -17,7 +17,7 @@ support mageia urpm*
 
 =item *
 
-short for all filesystem commands
+short alias for all filesystem commands
 
 =item *
 
