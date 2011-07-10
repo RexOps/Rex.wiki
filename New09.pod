@@ -1,6 +1,6 @@
 =pod
 
-These functions are new in (R)?ex Version 0.9. 
+These functions are new in (R)?ex Version 0.9. Download (R)?ex here: L<http://rexify.org/get/>
 
 =head2 Rex
 
