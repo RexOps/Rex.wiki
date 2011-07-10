@@ -1,0 +1,65 @@
+=pod
+
+These functions are new in (R)?ex Version 0.9. 
+
+=head2 Rex
+
+=over 4
+
+=item *
+
+Register tasks as function if possible
+
+=item *
+
+New function B<get_operating_system> to get the Operating System.
+
+=item *
+
+B<Transactions>
+
+Added Transaction and the possibility to rollback on transaction failures.
+
+ use Rex::Transaction;
+ task "do_something", sub {
+    on_rollback {
+        unlink "/tmp/test";
+    };
+    
+    touch "/tmp/test";
+    die;
+ };
+ 
+ task "make", sub {
+    transaction {
+       do_task "do_something";
+    };
+ };
+
+=item *
+
+B<Inventory>
+
+Now it's possible to inventor your hardware. 
+
+ use Data::Dumper;
+ use Rex::Commands::Inventory;
+ task "inventory", "server1", "server2", sub {
+    my $inventory = inventor();
+    print Dumper($inventory);
+ };
+
+=item *
+
+New function B<file>
+
+Use this function to upload a file to your servers.
+
+ task "upload", "server1", sub {
+    file "$path/vhost.conf",
+       content   => template("../../templates/vhost.conf.tpl"),
+       # on change of the file, do something
+       on_change => sub { say "file was modified"; };
+ };
+
+=back
