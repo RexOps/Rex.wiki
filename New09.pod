@@ -44,7 +44,7 @@ Added Transaction and the possibility to rollback on transaction failures.
 
 B<Inventory>
 
-Now it's possible to inventor your hardware. 
+Now it's possible to make an inventory of your hardware. 
 
  use Data::Dumper;
  use Rex::Commands::Inventory;
