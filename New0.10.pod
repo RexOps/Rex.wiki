@@ -1,0 +1,78 @@
+=pod
+
+These functions are new in (R)?ex Version 0.10. Download (R)?ex here: L<http://rexify.org/get/>
+
+=head2 Rex
+
+=over 4
+
+=item *
+
+Added a network module
+
+ use Rex::Commands::Network;
+    
+ my @routes = route;
+ print Dumper(\@routes);
+    
+ my $default_gw = default_gateway;
+ default_gateway "192.168.2.1";
+     
+ my @netstat = netstat;
+ my @tcp_connections = grep { $_->{"proto"} eq "tcp" } netstat;
+
+=item *
+
+Added mount and umount functions to the Fs module
+
+ task "mount", "server01", sub {
+    mount "/dev/sda5", "/tmp";
+    mount "/dev/sda6", "/mnt/sda6",
+               fs => "ext3",
+               options => [qw/noatime async/];
+ };
+
+ task "umount", "server01", sub {
+    umount "/tmp";
+ };
+
+=item *
+
+Added a cron module
+
+ use Rex::Commands::Cron;
+     
+ cron add => "root", {
+            minute => '5',
+            hour   => '*',
+            day_of_month    => '*',
+            month => '*',
+            day_of_week => '*',
+         };
+           
+ cron list => "root";
+      
+ cron delete => "root", 3;
+
+=item *
+
+Inventory Module
+
+Added more information to the returned hash as proposed by Franky on the mailinglist.
+
+=item * 
+
+Package Module
+
+Added a new function I<installed_packages> to get information of all installed packages.
+
+ task "get-installed", "server1", sub {
+    
+     for my $pkg (installed_packages()) {
+        say "name     : " . $pkg->{"name"};
+        say "  version: " . $pkg->{"version"};
+     }
+     
+ };
+
+=back
