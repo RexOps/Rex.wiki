@@ -3,7 +3,7 @@
 This Roadmap is subject to change.
 
 
-=head2 0.7
+=head2 0.12
 
 =over 4
 
@@ -13,15 +13,7 @@ Support for adding and removing of services from the runlevel
 
 =item *
 
-support mageia urpm*
-
-=item *
-
-short alias for all filesystem commands
-
-=item *
-
-SSH Key rollout for user
+Rex-Master / Agent
 
 =back
 
