@@ -13,7 +13,11 @@ Support for adding and removing of services from the runlevel
 
 =item *
 
-Rex-Master / Agent
+Sudo 
+
+=item *
+
+Manage (basic) iptables rules
 
 =back
 
