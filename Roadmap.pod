@@ -3,21 +3,25 @@
 This Roadmap is subject to change.
 
 
-=head2 0.12
+=head2 0.14
 
 =over 4
 
 =item *
 
-Support for adding and removing of services from the runlevel
+First version of a master and an agent.
 
 =item *
 
-Sudo 
+BSD support
 
 =item *
 
-Manage (basic) iptables rules
+Performance
+
+=item *
+
+...
 
 =back
 
