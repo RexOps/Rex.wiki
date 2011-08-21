@@ -1,0 +1,25 @@
+=pod
+
+These functions are new in (R)?ex Version 0.14. Download (R)?ex here: L<http://rexify.org/get/>
+
+=head2 Rex
+
+=over 4
+
+=item *
+
+Added Ubuntu Support for 10.04 LTS and 11.04 LTS
+
+=item *
+
+Added Ubuntu Packages for 10.04 and 11.04
+
+=item *
+
+Added FreeBSD Support
+
+=item *
+
+Extended the API of Rex::Task->run to pass arguments to tasks.
+
+=back
