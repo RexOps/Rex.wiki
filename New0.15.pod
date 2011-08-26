@@ -1,0 +1,29 @@
+=pod
+
+These functions are new in (R)?ex Version 0.15. Download (R)?ex here: L<http://rexify.org/get/>
+
+=head2 Rex
+
+=over 4
+
+=item *
+
+Added Scientific Linux Support
+
+=item *
+
+Added Gentoo Support
+
+=item *
+
+Increased timeouts/check intervalls for Jiffybox
+
+=item *
+
+fixed a template bug with $ signs
+
+=item *
+
+Added a function I<is_redhat> to detect redhat systems (like Centos, Scientific Linux, RHEL, ...)
+
+=back
