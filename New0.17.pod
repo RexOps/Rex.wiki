@@ -18,6 +18,8 @@ Added Solaris 10 support
 
 Added a caching layer
 
+There is a new command line switch I<-c> to turn on caching. Right now only the Rex::Hardware::Host module use the layer but this should already speed up execution on *BSD and Solaris systems.
+
 =item *
 
 Added I<operating_system_version()> to get the os version.
