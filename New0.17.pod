@@ -1,0 +1,35 @@
+=pod
+
+These functions are new in (R)?ex Version 0.17. Download (R)?ex here: L<http://rexify.org/>
+
+=head2 Rex
+
+=over 4
+
+=item *
+
+Added Solaris 11 support
+
+=item *
+
+Added Solaris 10 support
+
+=item *
+
+Added a caching layer
+
+=item *
+
+Added I<operating_system_version()> to get the os version.
+
+ task "prepare", "server1", "server2", sub {
+    if(operating_system_version() < 10) {
+       say "to old...";
+    }
+ };
+
+=item *
+
+fixed local copy error handling
+
+=back
