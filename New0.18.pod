@@ -1,0 +1,13 @@
+=pod
+
+These functions are new in (R)?ex Version 0.18. Download (R)?ex here: L<http://rexify.org/>
+
+=head2 Rex
+
+=over 4
+
+=item *
+
+Added Support for Solaris 10/11, NetBSD, OpenBSD and FreeBSD to the Network module.
+
+=back
