@@ -10,6 +10,10 @@ These functions are new in (R)?ex Version 0.19. Download (R)?ex here: L<http://r
 
 Added output modules. First output module is a JUnit compatible output to use Rex together with Jenkins.
 
+ rex -o JUnit $task
+
+This will product a file junit_output.xml which can be used by Jenkins.
+
 =item *
 
 Added support for environments.
