@@ -4,6 +4,8 @@ Welcome to the (R)?ex wiki!
 
 You can define small tasks, chain tasks to batches, link them with servers or server groups and execute them easily in your terminal.
 
+*** Please read the documentation at http://rexify.org/. This Wiki might be not as up-to-date as the website. ***
+
 ## Get started
 * [[Installation]]
 * [[Login to a remote system|Login]]
