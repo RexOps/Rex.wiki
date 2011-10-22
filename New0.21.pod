@@ -1,0 +1,113 @@
+=pod
+
+These functions are new in (R)?ex Version 0.21. Download (R)?ex here: L<http://rexify.org/>
+
+=head2 Rex
+
+=over 4
+
+=item *
+
+Source Control
+
+Now you can checkout subversion and git repositories with Rex.
+
+ set repository => "myrepo",
+      url => "git@foo.bar:myrepo.git";
+    
+ task "checkout", sub {
+    checkout "myrepo";
+ };
+
+See L<http://rexify.org/api/Rex/Commands/SCM.pm.html> for more information.
+
+=item *
+
+allow multiple groups for a task
+
+ group "frontend" => "fe01", "fe02";
+ group "backend"  => "be01", "be02";
+    
+ task "prepare", group => [ "frontend", "backend" ], sub {
+    say run "uptime";
+ };
+
+=item *
+
+every task can have its own auth information
+
+ user "root";
+ password "test";
+    
+ task "prepare", "server1", sub {
+     # will authenticate as root/test
+ };
+   
+ task "prepare2", "server1", sub {
+     # will also authenticate as root/test
+ };
+   
+ # all tasks from here down will authenticate as deploy/testdeploy
+ user "deploy";
+ password "testdeploy";
+ task "deploy", "server1", sub {
+     # will authenticate as deploy/testdeploy
+ };
+
+=item *
+
+fixed running of multiple tasks by do_task
+
+=item *
+
+user module: add ssh key
+
+ task "createuser", "server1", sub {
+    create_user "foo",
+        home => "/home/foo",
+        ssh_key => "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAAB...";
+ };
+
+=item *
+
+use generic auth method from Net::SSH2 (patch from Jose Luis Martinez)
+
+=item *
+
+ssh port isn't fix anymore (patch from Jose Luis Martinez)
+
+ group "frontend", "fe01:2222", "fe02";
+
+Rex will now connect to fe01 on port 2222 and on fe02 to port 22.
+
+ port 2222;
+ task "prepare", "server1", "server2", sub {
+    # will always connect to port 2222
+ };
+
+=item *
+
+file and upload now scans for environment specifiy files first
+
+ task "upload", "server1", sub {
+    file "/etc/passwd",
+       source => "files/etc/passwd";
+ };
+
+If called with I<rex -E stage> it will first try to upload "files/etc/passwd.stage" and if not found "files/etc/passwd"
+
+=item *
+
+fixed windows syslog bug #6, thanks to aero
+
+=item *
+
+added -nolog parameter to logging function to disable logging at all
+
+=item *
+
+added posibility to evaluate perl code within the -H cli parameter
+
+ bash# rex -H 'perl:map { "server-$_"; } (1,2,3)' task
+
+=back
