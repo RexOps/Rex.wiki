@@ -2,7 +2,7 @@
 
 You can create users in yours servers.  
 
- use Rex::User;
+ use  Rex::Commands::User;
 
  user "root"; 
  password "PASSWORD";
