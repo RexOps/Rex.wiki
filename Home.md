@@ -15,6 +15,7 @@ You can define small tasks, chain tasks to batches, link them with servers or se
 * [[Filesystem Commands|FunctionFilesystem]]
 * [[Manipulate Files|FunctionManipulateFile]]
 * [[Up-/Download|FunctionUploadDownload]]
+* [[Create User|CreateUser]]
 
 ## Useful Helpers
 * [[Group Server|GroupServer]]
