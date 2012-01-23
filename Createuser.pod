@@ -1,13 +1,14 @@
-You can create users yours servers. 
+=pod
 
-`
-use Rex::User;
+You can create users yours servers.  
 
-user "root";
-password "PASSWORD";
+ use Rex::User;
 
-desc "create user";
-task "create-user", "my.server.com", sub {
+ user "root"; 
+ password "PASSWORD";
+
+ desc "create user";
+ task "create-user", "my.server.com", sub {
        create_user 'USER' => {
        home => '/home/USER',
        comment => 'USER Account',
@@ -15,4 +16,3 @@ task "create-user", "my.server.com", sub {
        ssh_key => 'ssh-rsa AAAAB3Nza.....',
     };
  };
-`
