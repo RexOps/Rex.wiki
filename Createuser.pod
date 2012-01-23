@@ -1,6 +1,6 @@
 =pod
 
-You can create users yours servers.  
+You can create users in yours servers.  
 
  use Rex::User;
 
