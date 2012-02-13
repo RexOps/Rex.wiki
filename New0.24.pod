@@ -66,4 +66,11 @@ It is now possible to write templates inside your Rexfile.
 
 * added lvm create functions
 
+ pvcreate "/dev/sda1";
+ vgcreate vg0 => "/dev/sda1", "/dev/sda2";
+ lvcreate "lv0",
+    size => "20G",
+    onvg => "vg0",
+    fstype => "ext3";
+
 * fixed bugs
