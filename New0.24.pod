@@ -1,0 +1,69 @@
+=pod
+
+These functions are new in (R)?ex Version 0.23. Download (R)?ex here: L<http://rexify.org/>
+
+=head2 Rex
+
+=over 4
+
+=item *
+
+use Rex as a library for your own project.
+
+ use Rex;
+ use Rex::Commands::Run;
+ use Rex::Commands::Fs;
+ use Rex::Commands::Pkg;
+ 
+ Rex::connect(
+    server => "remotehost",
+    user   => "root",
+    private_key => "/home/jan/.ssh/id_rsa",
+    public_key  => "/home/jan/.ssh/id_rsa.pub",
+ );
+ 
+ if(is_file("/etc/sudoers")) {
+     # do something
+ }
+ 
+ install package => "apache2";
+
+* Extended Iptables Module with a flush command
+
+ use Rex::Commands::Iptables;
+ iptables -F;
+
+* Inline Templates
+
+It is now possible to write templates inside your Rexfile.
+
+ task "foo", sub {
+     file "/etc/foo",
+        content => template("@mytemplate.conf",
+            user => 'bar',
+        );
+ };
+ 
+ __DATA__
+ @mytemplate.conf
+ <?php
+ $DB['user'] = "<%= $::user %>";
+ @end
+
+* cloud_instance command now returns instance info after create
+
+* added cli parameters to before/around hooks
+
+ task "foo", sub {
+    my ($param) = shift;
+    # ...
+ };
+ 
+ before foo => sub {
+    my ($server, $server_ref, $param) = @_;
+    # do something before "foo"
+ };
+
+* added lvm create functions
+
+* fixed bugs
