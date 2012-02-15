@@ -15,4 +15,6 @@ It is possible to search and use the community recipe directory with the I<rexif
  rexify --search term
  rexify newproject --use Wanted::Module
 
+You can find the recipe directory here: L<https://github.com/krimdomu/rex-recipes>
+
 =back
