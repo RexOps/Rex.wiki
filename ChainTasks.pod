@@ -13,6 +13,6 @@ If you want to chain tasks you can do this with a feature called I<Batch>.
  desc "Do task1 & task2";
  batch "everything" => "task1", "task2";
 
-No you can execute the batch I<everything> with the "-b" option.
+Now you can execute the batch I<everything> with the "-b" option.
 
  rex -b everything
