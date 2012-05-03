@@ -11,3 +11,9 @@ If you have multiple servers you just want to group them. So you don't have to a
  task "uname", group => "frontend", sub {
      run "uname";
  };
+
+To use multiple groups you can use the following syntax:
+
+ task "install_ntpdate", group => ["frontend", "smtp"], sub {
+     run "uname";
+ };
