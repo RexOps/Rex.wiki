@@ -30,7 +30,7 @@ You can define small tasks, chain tasks to batches, link them with servers or se
 * If you have some suggestions how to improve (R)?ex, just post an issue.
 
 ## Development
-* [[Roadmap|Roadmap]]
+* [[New in 0.27|New0.27]]
 * [[New in 0.26|New0.26]]
 * [[New in 0.25|New0.25]]
 * [[New in 0.24|New0.24]]
@@ -52,3 +52,4 @@ You can define small tasks, chain tasks to batches, link them with servers or se
 * [[New in 0.4|New04]]
 * [[New in 0.3|New03]]
 * [[New in 0.2|New02]]
+* [[Roadmap|Roadmap]]
