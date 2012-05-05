@@ -8,6 +8,10 @@ These functions are new in (R)?ex Version 0.27. Download (R)?ex here: L<http://r
 
 =item *
 
+Added support and packages for Ubuntu 12.04.
+
+=item *
+
 Added callback function to run command
 
  task "foo", sub {
