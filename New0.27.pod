@@ -1,0 +1,51 @@
+=pod
+
+These functions are new in (R)?ex Version 0.27. Download (R)?ex here: L<http://rexify.org/>
+
+=head2 Rex
+
+=over 4
+
+=item *
+
+Added callback function to run command
+
+ task "foo", sub {
+    run "ls -l ", sub {
+       my ($stdout, $stderr) = @_;
+       print ">> $stdout\n";
+    };
+ };
+
+=item *
+
+Added possibility to change logging format
+
+ logformat "[%D] - %h %p";
+
+See L<http://rexify.org/api/Rex/Commands.pm.html> for more information.
+
+=item *
+
+Added colorized output if Term::ANSIColor is available.
+
+=item *
+
+Added on_change option to sed command. Thanks to Samuele Togini.
+
+ task "foo", sub {
+    sed qr{search}, "replace", "/var/log/auth.log",
+           on_change => sub {
+              say "file was changed";
+           };
+ }; 
+
+=item *
+
+Fixed a bug with an older lvm version
+
+=item *
+
+Ongoing code refactoring, to support other transport protocols.
+
+=back 
