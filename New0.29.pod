@@ -88,6 +88,3 @@ Samuele Tognini
 Sven Dowideit
 
 =back
-
-
-=back
