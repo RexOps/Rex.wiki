@@ -68,3 +68,26 @@ Added experimental feature: shared variables
 These variables get shared across the tasks.
 
 =back
+
+=head2 THANKS
+
+For this version i will specially thank the following people for their great help! (alphabetical order)
+
+=over
+
+=item *
+
+Jean Charles Passard
+
+=item *
+
+Samuele Tognini
+
+=item *
+
+Sven Dowideit
+
+=back
+
+
+=back
