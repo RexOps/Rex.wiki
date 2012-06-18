@@ -14,18 +14,17 @@ And call it:
  rex useradd --username=user1 --password=securepw
 
 Note: Passing parameters cannot be done to a batch command.  If you wish to do this bundle tasks in the following fashion and then call that task as above.
+ use Data::Dumper;
 
-use Data::Dumper;
-
-task "task1", sub {
+ task "task1", sub {
    print Dumper(\@_);
-};
+ };
 
-task "task2", sub {
+ task "task2", sub {
    print Dumper(\@_);
-};
-
-task "task1and2", sub {
+ };
+ 
+ task "task1and2", sub {
    #List of tasks start and end /task1...n/
    do_task [qw/task1 task2/];                                                                                                          
-};
+ };
