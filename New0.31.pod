@@ -1,0 +1,9 @@
+=pod
+
+These things are new in (R)?ex Version 0.31. Download (R)?ex here: http://rexify.org/.
+
+=head1 General
+
+The communication protocol is now exchangeable. It supports now SSH and HTTP(s). A Rex HTTP Endpoint is available as an extra package.
+
+Read the documentation at L<http://rexify.org/howtos/http-transport.html>.
