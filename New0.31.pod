@@ -6,6 +6,38 @@ These things are new in (R)?ex Version 0.31. Download (R)?ex here: http://rexify
 
 =head1 General
 
+=over 4
+
+=item *
+
+Communication Protocol exchangeable
+
 The communication protocol is now exchangeable. It supports now SSH and HTTP(s). A Rex HTTP Endpoint is available as an extra package.
 
 Read the documentation at L<http://rexify.org/howtos/http-transport.html>.
+
+=item *
+
+Set Authentication per Group or Task. You have to define the groups and tasks first before you can modify the authentication for them.
+
+ group frontends => "web[01..10]";
+ group backends => "be[01..05]";
+   
+ auth for => "frontends" => 
+                  user => "root",
+                  password => "foobar";
+    
+ auth for => "backends" =>
+                  user => "admin",
+                  private_key => "/path/to/id_rsa",
+                  public_key => "/path/to/id_rsa.pub",
+                  sudo => TRUE;
+    
+ task "prepare", group => ["frontends", "backends"], sub {
+    # do something
+ };
+    
+ auth for => "prepare" =>
+                  user => "root";
+
+=back
