@@ -22,6 +22,7 @@ Set Authentication per Group or Task.
 
 You have to define the groups and tasks first before you can modify the authentication for them.
 
+Authentication settings for tasks have always precedence over group settings.
 
  group frontends => "web[01..10]";
  group backends => "be[01..05]";
