@@ -22,7 +22,7 @@ You have to define the groups and tasks first before you can modify the authenti
 
 Authentication settings for tasks have always precedence over group settings.
 
- use Rex -feature 0.31;
+ use Rex -feature => 0.31;
   
  group frontends => "web[01..10]";
  group backends => "be[01..05]";
@@ -54,7 +54,7 @@ For new features that may be incompatible there is a new feature flag to explici
 You can active new features by version in your Rexfile.
 
  # Rexfile
- use Rex -feature 0.31;
+ use Rex -feature => 0.31;
    
  user "root";
  password "foo";
