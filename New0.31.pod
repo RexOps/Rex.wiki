@@ -1,7 +1,5 @@
 =pod
 
-Hint: The release isn't uploaded yet!
-
 These things are new in (R)?ex Version 0.31. Download (R)?ex here: http://rexify.org/.
 
 =head1 General
