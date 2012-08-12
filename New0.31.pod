@@ -16,12 +16,14 @@ Read the documentation at L<http://rexify.org/howtos/http-transport.html>.
 
 =item *
 
-Set Authentication per Group or Task.
+Set Authentication per Group or Task. (Only with 0.31 features enabled)
 
 You have to define the groups and tasks first before you can modify the authentication for them.
 
 Authentication settings for tasks have always precedence over group settings.
 
+ use Rex -feature 0.31;
+  
  group frontends => "web[01..10]";
  group backends => "be[01..05]";
    
@@ -42,4 +44,23 @@ Authentication settings for tasks have always precedence over group settings.
  auth for => "prepare" =>
                   user => "root";
 
+
+=item *
+
+Feature flags
+
+For new features that may be incompatible there is a new feature flag to explicit activate those features.
+
+You can active new features by version in your Rexfile.
+
+ # Rexfile
+ use Rex -feature 0.31;
+   
+ user "root";
+ password "foo";
+  
+ task prepare => sub {
+ };
+
 =back
+
