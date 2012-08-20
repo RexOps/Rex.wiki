@@ -1,0 +1,23 @@
+=pod
+
+!!! Not released yet !!!
+
+These things are new in (R)?ex Version 0.32. Download (R)?ex here: http://rexify.org/.
+
+=head1 General
+
+=over 4
+
+=item *
+
+Reporting Class
+
+There is now a new function called I<report($string)>. This function will be used in future releases to send reporting strings to report servers.
+
+=item *
+
+Exchangeable Worker Module
+
+It is now possible to replace the default Worker Model with custom ones. One custom worker is L<https://github.com/krimdomu/distributed-rex> that distributes the execution of tasks with the help of Gearman (L<http://gearman.org>).
+
+=back
