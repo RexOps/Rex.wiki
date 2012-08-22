@@ -24,4 +24,10 @@ Amazon Cloud Module
 
 Fixed a bug with the I<stop> command. And added I<start> command.
 
+=item *
+
+ALT Linux Support
+
+Many thanks to Nikolay Fetisov. He wrote the ALT Linux Module.
+
 =back
