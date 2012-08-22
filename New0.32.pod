@@ -20,4 +20,10 @@ Exchangeable Worker Module
 
 It is now possible to replace the default Worker Model with custom ones. One custom worker is L<https://github.com/krimdomu/distributed-rex> that distributes the execution of tasks with the help of Gearman (L<http://gearman.org>).
 
+=item *
+
+Amazon Cloud Module
+
+Fixed a bug with the I<stop> command. And added I<start> command.
+
 =back
