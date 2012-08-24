@@ -4,6 +4,45 @@
 
 These things are new in (R)?ex Version 0.33. Download (R)?ex here: http://rexify.org/.
 
+=head1 General
+
+=over 4
+
+=item *
+
+Mounting
+
+It is now possible to write mount entries to /etc/fstab with the I<persistent> option.
+
+ mount "/dev/sda5", "/mnt/sda5",
+    persistent => TRUE;
+
+
+=item *
+
+Partitioning
+
+It is now possible to mount the new created partition.
+
+ partition "/",
+    fstype => "ext3",
+    size   => 15000,
+    ondisk => "sda",
+    type   => "primary",
+    mount  => TRUE;
+
+And if you want to write fstab entries directly.
+
+ partition "/",
+    fstype => "ext3",
+    size   => 15000,
+    ondisk => "sda",
+    type   => "primary",
+    mount_persistent  => TRUE;
+
+
+=back
+
 =head1 Templates
 
 =over 4
