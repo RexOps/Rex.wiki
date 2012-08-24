@@ -10,7 +10,7 @@ These things are new in (R)?ex Version 0.33. Download (R)?ex here: http://rexify
 
 =item *
 
-Mounting
+Mounting (Thanks to Laird Liu)
 
 It is now possible to write mount entries to /etc/fstab with the I<persistent> option.
 
@@ -49,7 +49,7 @@ And if you want to write fstab entries directly.
 
 =item *
 
-Template Class now exchangeable
+Template Class now exchangeable  (Thanks to Laird Liu)
 
 If you want to use another Template Class (for example Template::Toolkit) you can use it now.
 
