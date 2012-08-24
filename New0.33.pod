@@ -32,6 +32,6 @@ If you want to use another Template Class (for example Template::Toolkit) you ca
     file "/etc/foo/service.conf",
        content => template("service.conf.tpl", 
                                name => "foo",
-                               age => 999
+                               port => 1903
                   );
  };
