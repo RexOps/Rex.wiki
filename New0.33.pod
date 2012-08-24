@@ -1,0 +1,36 @@
+=pod
+
+!!! This isn't released yet !!! If you want to test it checkout 0.33 branch.
+
+These things are new in (R)?ex Version 0.33. Download (R)?ex here: http://rexify.org/.
+
+=head1 General
+
+=over 4
+
+=item *
+
+Template Class now exchangeable
+
+If you want to use another Template Class (for example Template::Toolkit) you can use it now.
+
+ use strict;
+ use warnings;
+  
+ use Template;
+  
+ set template_function => sub {
+    my ($content, $vars) = @_;
+    my $t = Template->new;
+    my $out;
+    $t->process(\$content, $vars, \$out);
+    return $out;
+ };
+  
+ task foo => sub {
+    file "./hello.txt",
+       content => template("test.tpl", 
+                               name => "foo",
+                               age => 999
+                  );
+ };
