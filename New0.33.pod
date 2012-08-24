@@ -4,7 +4,7 @@
 
 These things are new in (R)?ex Version 0.33. Download (R)?ex here: http://rexify.org/.
 
-=head1 General
+=head1 Templates
 
 =over 4
 
