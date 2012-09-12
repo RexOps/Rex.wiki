@@ -69,6 +69,16 @@ This is just a cosmetic one. It is now possible to write task this way:
 
 =back
 
+=head1 User Management
+
+There is a new option I<no_create_home>. If this option is set the home directory of the user will not be created.
+
+If the I<ssh_key> option is set it will only create the .ssh directory if the home directory exists.
+
+ create_user "foo",
+     home => "/data/homes/foo",
+     no_create_home => TRUE;
+
 =head1 Templates
 
 =over 4
