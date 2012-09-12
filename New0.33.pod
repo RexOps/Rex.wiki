@@ -40,6 +40,32 @@ And if you want to write fstab entries directly.
     type   => "primary",
     mount_persistent  => TRUE;
 
+=item *
+
+New keyword I<make>.
+
+This is just a cosmetic one. It is now possible to write task this way:
+
+ # old
+ task prepare => sub {
+    # do something
+ };
+ 
+ # new
+ task prepare => make {
+     # do something
+ };
+
+
+ # old
+ task "prepare", group => "foo", sub {
+     # do something
+ };
+ 
+ # new
+ task "prepare", group => "foo", make {
+    # do something
+ };
 
 =back
 
