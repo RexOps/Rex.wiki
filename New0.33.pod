@@ -75,6 +75,7 @@ If you want to use another Template Class (for example Template::Toolkit) you ca
                   );
  };
 
+=back
 
 =head1 Modules
 
@@ -82,16 +83,39 @@ It is now easier to write independant modules. There is no break in compatibilit
 
 Old-Way Module structure:
 
+=over 4
+
+=item *
+
 lib/Apache.pm
+
+=item *
+
 lib/templates/apache-template
+
+=item *
+
 lib/Apache/SubModule.pm
 
+=back
 
 New Module structure:
 
+=over 4
+
+=item *
+
 lib/Apache/Module.pm (this is the old lib/Apache.pm)
+
+=item *
+
 lib/Apache/templates/apache-template
+
+=item *
+
 lib/Apache/SubModule.pm
+
+=back
 
 =head2 Converting an old Module
 
