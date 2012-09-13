@@ -10,6 +10,22 @@ These things are new in (R)?ex Version 0.33. Download (R)?ex here: http://rexify
 
 =item *
 
+Speed improvement
+
+The I<-c> (Cache) CLI option speeds up execution very much.
+
+=item *
+
+Profiler Class
+
+This is mostly for developers. There is now a profiler class to profile execution of I<things>.
+
+If you want to generate a profiling output you can do this with:
+
+ rex -dd $yourtask
+
+=item *
+
 Mounting (Thanks to Laird Liu)
 
 It is now possible to write mount entries to /etc/fstab with the I<persistent> option.
