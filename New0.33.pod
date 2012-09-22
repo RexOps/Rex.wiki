@@ -83,6 +83,10 @@ This is just a cosmetic one. It is now possible to write task this way:
     # do something
  };
 
+=item *
+
+Usability improvements, thanks to Anders Ossowicki
+
 =back
 
 =head1 User Management
