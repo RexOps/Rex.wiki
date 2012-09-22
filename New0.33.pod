@@ -1,6 +1,10 @@
 =pod
 
-!!! This isn't released yet !!! If you want to test it checkout 0.33 branch.
+!!! This isn't released yet !!! 
+
+Uploaded to stage repository. (2012-09-22)
+
+If you want to test Rex 0.33 feel free to use our stage repository at L<http://stage.rex.linux-files.org/>
 
 These things are new in (R)?ex Version 0.33. Download (R)?ex here: http://rexify.org/.
 
