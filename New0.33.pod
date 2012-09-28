@@ -95,6 +95,12 @@ Usability improvements, thanks to Anders Ossowicki
 
 =head1 User Management
 
+=over 4
+
+=item *
+
+New option I<no_create_home>
+
 There is a new option I<no_create_home>. If this option is set the home directory of the user will not be created.
 
 If the I<ssh_key> option is set it will only create the .ssh directory if the home directory exists.
@@ -102,6 +108,12 @@ If the I<ssh_key> option is set it will only create the .ssh directory if the ho
  create_user "foo",
      home => "/data/homes/foo",
      no_create_home => TRUE;
+
+=item *
+
+Fixed I<expire> bug for create_user
+
+=back 
 
 =head1 Templates
 
