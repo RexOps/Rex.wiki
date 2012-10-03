@@ -64,6 +64,8 @@ Than you can include your Module into your Rexfile.
  # Rexfile
  include qw/Apache/;
   
+ user "root";
+ 
  group httpds => "webserver[01..10]";
  group mysqls => "db[01..04]";
    
