@@ -24,6 +24,7 @@ You can define small tasks, chain tasks to batches, link them with servers or se
 ## Examples
 * [[Running Local|Local]]
 * [[Custom parameter for a task|TaskParameter]]
+* [[Writing Modules|WritingModules]]
 
 ## Get help
 * Just join #rex on freenode
