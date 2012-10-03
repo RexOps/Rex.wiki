@@ -2,6 +2,8 @@
 
 =head1 Writing Modules
 
+This is applicable sind Rex 0.33.
+
 If you want to share tasks between projects or with others you can write modules. Modules are in fact normal Perl Packages.
 
 =head2 Creating Directory structure
