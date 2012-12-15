@@ -1,0 +1,74 @@
+=pod
+
+These things are new in (R)?ex Version 0.35. Download (R)?ex here: http://rexify.org/.
+
+!!! This version isn't released yet !!!
+
+=head1 General
+
+=over 4
+
+=item *
+
+VirtualBox support for Rex::Commands::Virtualization
+
+=item *
+
+Rex::Commands::Box
+
+Functions to easily work with VirtualBox images.
+
+ task "init", sub {
+   
+   my $param = shift;
+   
+   box {
+      my ($box) = @_;
+      $box->name($param->{name});
+      $box->url($param->{url});
+      $box->network(1 => {
+         type => "nat",
+      });
+   
+      # only works with network type = nat
+      # if a key ssh is present, rex will use this to log into the vm
+      # you need this if you run VirtualBox not on your local host.
+      $box->forward_port(ssh => [2222 => 22]);
+   
+      $box->share_folder("myhome" => "/home/jan");
+   
+      $box->auth(
+         user => "root",
+         password => "box",
+      );
+  
+      $box->setup(qw/install_webserver/);
+   };
+  
+ };
+ 
+ task "down", sub {
+    
+   my $param = shift;
+ 
+   my $box = Rex::Commands::Box->new(name => $param->{name});
+   $box->stop;
+ };
+  
+ task "install_webserver", sub {
+   install "apache2";
+ };
+
+=item *
+
+Fixed API usage of Rex
+
+=item *
+
+Merged pull request #82
+
+=item *
+
+Merged pull request #79
+
+=back
