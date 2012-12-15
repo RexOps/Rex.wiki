@@ -17,7 +17,9 @@ VirtualBox support for Rex::Commands::Virtualization
 Rex::Commands::Box
 
 Functions to easily work with VirtualBox images.
-
+ 
+ use Rex::Commands::Box;
+ 
  task "init", sub {
    
    my $param = shift;
