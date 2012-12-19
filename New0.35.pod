@@ -63,6 +63,23 @@ Functions to easily work with VirtualBox images.
 
 =item *
 
+auth for now works with regular expresions.
+
+ # Rexfile
+
+ task foo => sub {
+ };
+ task example => sub {
+ };
+ task example2 => sub {
+ };
+   
+  set auth for qr{^example\d$} =>
+     user => "example",
+     password => "foob4r";
+
+=item *
+
 Fixed API usage of Rex
 
 =item *
