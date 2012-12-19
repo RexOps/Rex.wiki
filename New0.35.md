@@ -71,7 +71,7 @@ Functions to easily work with VirtualBox images.
      password => "foob4r";
 ```
 
-* It is now possible to use the _repository_ function for multiple distributions.
+* It is now possible to use the **repository** function for multiple distributions.
 
 ```perl
  task "add-repo", "server1", "server2", sub {
@@ -92,9 +92,9 @@ Functions to easily work with VirtualBox images.
    };
  };
 ```
-The Key that is used is the return value of _get_operating_system()_.
+The Key that is used is the return value of **get_operating_system()**.
 
-It is also possible to add a I<after> hook like this:
+It is also possible to add a **after** hook like this:
 ```perl
  task "add-repo", "server1", "server2", sub {
    repository add => myrepo => {
