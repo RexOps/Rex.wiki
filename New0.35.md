@@ -1,23 +1,15 @@
-=pod
-
 These things are new in (R)?ex Version 0.35. Download (R)?ex here: http://rexify.org/.
 
 !!! This version isn't released yet !!!
 
-=head1 General
+# General
 
-=over 4
+* VirtualBox support for Rex::Commands::Virtualization
 
-=item *
-
-VirtualBox support for Rex::Commands::Virtualization
-
-=item *
-
-Rex::Commands::Box
+* Rex::Commands::Box
 
 Functions to easily work with VirtualBox images.
- 
+```perl
  use Rex::Commands::Box;
  
  task "init", sub {
@@ -60,11 +52,11 @@ Functions to easily work with VirtualBox images.
  task "install_webserver", sub {
    install "apache2";
  };
+```
 
-=item *
+* **auth for** now works with regular expresions.
 
-auth for now works with regular expresions.
-
+```perl
  # Rexfile
 
  task foo => sub {
@@ -77,11 +69,11 @@ auth for now works with regular expresions.
   set auth for qr{^example\d$} =>
      user => "example",
      password => "foob4r";
+```
 
-=item *
+* It is now possible to use the _repository_ function for multiple distributions.
 
-It is now possible to use the I<repository> function for multiple distributions.
-
+```perl
  task "add-repo", "server1", "server2", sub {
    repository add => myrepo => {
       Ubuntu => {
@@ -99,11 +91,11 @@ It is now possible to use the I<repository> function for multiple distributions.
       },
    };
  };
-
-The Key that is used is the return value of I<get_operating_system()>.
+```
+The Key that is used is the return value of _get_operating_system()_.
 
 It is also possible to add a I<after> hook like this:
-
+```perl
  task "add-repo", "server1", "server2", sub {
    repository add => myrepo => {
       Ubuntu => {
@@ -130,17 +122,10 @@ It is also possible to add a I<after> hook like this:
       },
    };
  };
+```
 
-=item *
+* Fixed API usage of Rex
 
-Fixed API usage of Rex
+* Merged pull request #82
 
-=item *
-
-Merged pull request #82
-
-=item *
-
-Merged pull request #79
-
-=back
+* Merged pull request #79
