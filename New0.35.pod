@@ -80,6 +80,59 @@ auth for now works with regular expresions.
 
 =item *
 
+It is now possible to use the I<repository> function for multiple distributions.
+
+ task "add-repo", "server1", "server2", sub {
+   repository add => myrepo => {
+      Ubuntu => {
+         url => "http://foo.bar/repo",
+         distro => "precise",
+         repository => "foo",
+      },
+      Debian => {
+         url => "http://foo.bar/repo",
+         distro => "squeeze",
+         repository => "foo",
+      },
+      CentOS => {
+         url => "http://foo.bar/repo",
+      },
+   };
+ };
+
+The Key that is used is the return value of I<get_operating_system()>.
+
+It is also possible to add a I<after> hook like this:
+
+ task "add-repo", "server1", "server2", sub {
+   repository add => myrepo => {
+      Ubuntu => {
+         url => "http://foo.bar/repo",
+         distro => "precise",
+         repository => "foo",
+         after => sub {
+              # import gpg key
+         },
+      },
+      Debian => {
+         url => "http://foo.bar/repo",
+         distro => "squeeze",
+         repository => "foo",
+         after => sub {
+              # import gpg key
+         },
+      },
+      CentOS => {
+         url => "http://foo.bar/repo",
+         after => sub {
+              # import gpg key
+         },
+      },
+   };
+ };
+
+=item *
+
 Fixed API usage of Rex
 
 =item *
