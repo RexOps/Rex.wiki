@@ -6,6 +6,44 @@ These things are new in (R)?ex Version 0.35. Download (R)?ex here: http://rexify
 
 * VirtualBox support for Rex::Commands::Virtualization
 
+```perl
+use Rex::Commands::Virtualization;
+    
+set virtualization => { type => "VBox" };
+    
+use Data::Dumper;   
+
+print Dumper vm list => "all";
+print Dumper vm list => "running";
+    
+vm destroy => "vm01";
+    
+vm delete => "vm01"; 
+     
+vm start => "vm01";
+    
+vm shutdown => "vm01";
+    
+vm reboot => "vm01";
+    
+vm option => "vm01",
+         memory     => 512;
+              
+print Dumper vm info => "vm01";
+    
+# creating a vm 
+vm create => "vm01",
+      storage     => [
+         {   
+            file   => "/mnt/data/vbox/vm01.img",
+         }
+      ],
+      memory => 512,
+      type => "Linux26", 
+      cpus => 1,
+      boot => "cdrom";
+```
+
 * Rex::Commands::Box
 
 Functions to easily work with VirtualBox images.
