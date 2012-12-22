@@ -9,7 +9,7 @@ These things are new in (R)?ex Version 0.35. Download (R)?ex here: http://rexify
 ```perl
 use Rex::Commands::Virtualization;
     
-set virtualization => { type => "VBox" };
+set virtualization => "VBox";
     
 use Data::Dumper;   
 
