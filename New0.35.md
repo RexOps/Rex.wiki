@@ -165,5 +165,7 @@ It is also possible to add a **after** hook like this:
 * Fixed API usage of Rex
 
 * Merged pull request #82
+Better handling of $option parameter for 'install' - joris
 
 * Merged pull request #79
+Unwrapped double looping over files and regexes and adding $new_line if not present in absence of regexes - Mario Domgoergen
