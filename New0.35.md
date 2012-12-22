@@ -2,11 +2,11 @@ These things are new in (R)?ex Version 0.35. Download (R)?ex here: http://rexify
 
 There are now 2 new Webservices:
 
-* modules.rexify.org
+* http://modules.rexify.org
 
 A website where you can search for Rex modules and browse the documentation.
 
-* box.rexify.org
+* http://box.rexify.org
 
 A website where you can download prebuild Boxes and find information about Rex/Boxes. A module for easy deployment of development boxes. (currently only VirtualBox is supported)
 
