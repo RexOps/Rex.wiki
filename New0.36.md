@@ -6,6 +6,12 @@ These things are new in (R)?ex Version 0.36. Download (R)?ex here: http://rexify
 
 * OpenNebula Support via Modules.
 
+You can download OpenNebula module with the following command:
+
+```
+bash# rexify --use Rex::Cloud::OpenNebula
+```
+
 ```perl
 use strict;
 use warnings;
