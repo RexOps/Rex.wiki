@@ -56,7 +56,7 @@ task "list", sub {
 
 *  New function run_task
 
-With this function you can run a specific task on a given host.
+With this function you can run a specific task on a given host and get something in return.
 
 ```perl
 task "prepare", "server5", sub {
