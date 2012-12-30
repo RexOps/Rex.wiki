@@ -59,14 +59,17 @@ task "list", sub {
 With this function you can run a specific task on a given host.
 
 ```perl
-
-task "t1", sub {
+task "prepare", "server5", sub {
    # do something
-   run_task "t2", on => "192.168.7.3";
+   my $free_mem = run_task "get_free_mem", on => "server3";
+   if($free_mem < 100) {
+      say "Less than 100 MB free mem on server3";
+      # create a new server instance on server5 to unload server3
+   }
 };
 
-task "t2", sub {
-    # do somthing
+task "get_free_mem", sub {
+    return memory->{free};
 };
 
 ```
