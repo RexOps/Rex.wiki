@@ -79,3 +79,9 @@ task "get_free_mem", sub {
 };
 
 ```
+
+* get private ip of amazon ec2 instances (jdelgado7)
+
+* added function to extend cloud api with external modules
+
+* fixed #80. requiretty isn't a problem anymore
