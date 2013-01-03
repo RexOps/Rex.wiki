@@ -1,7 +1,5 @@
 These things are new in (R)?ex Version 0.36. Download (R)?ex here: http://rexify.org/.
 
-!!! This version isn't released yet !!!
-
 # General
 
 * OpenNebula Support via Modules.
