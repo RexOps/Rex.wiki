@@ -4,6 +4,10 @@ These things are new in (R)?ex Version 0.37. Download (R)?ex here: http://rexify
 
 # General
 
+* Eclipse Plugin for Rex
+
+With this plugin it is possible to call Rex tasks from within Eclipse. See https://github.com/krimdomu/eclipse-rex-plugin for more information.
+
 * Manipulate BIND DNS
 
 You can use thise module by installing it via _rexify_.
