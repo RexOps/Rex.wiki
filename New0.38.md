@@ -10,7 +10,15 @@ These things are new in (R)?ex Version 0.38. Download (R)?ex here: http://rexify
 bash# rexify MyProject --template=/mytemplates/foo.tpl
 ```
 
-* Added _update_system_ command to update a complete system.
+* jorisd updated and fixed documentation
+
+* fixed a problem with do_task() and lost ssh connections
+
+# Package Management
+
+* Debian: Daniel Baeurer added the possibility to add the architecture and an apt key.
+
+* Added update_system command to update a complete system.
 
 ```perl
 task "update_all", "server1", sub {
@@ -92,3 +100,8 @@ task "start_boxes", sub {
    boxes start => qw/box1 box2/;
 };
 ```
+
+# Cloud
+
+* Jonathan Delgado added security group to Amazon module
+
