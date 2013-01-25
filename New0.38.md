@@ -24,6 +24,71 @@ task "update_all", "server1", sub {
 * new function to get a server group out of box names
 
 ```perl
-group foo => get_box_group_for("machine1", "machine2", "machine3");
+group foo => map { $_->{name} } list_boxes;
 ```
 
+* Amazon support for Rex/Boxes
+
+* Possibility to describe your Rex/Boxes via a YAML file. So that you don't need to alter your Rexfile if you want to change the Box Provider. (for example to switch from VirtualBox to Amazon).
+
+```perl
+use Rex::Commands::Box init_file => "file.yml";
+```
+
+```
+type: VBox
+vms:
+   fe01:
+      url: http://box.rexify.org/box/ubuntu-server-12.10-amd64.ova
+      network:
+         1:
+            type: bridged
+            bridge: en1: Wi-Fi (AirPort)
+      setup: setup_frontend
+   db01:
+      url: http://box.rexify.org/box/ubuntu-server-12.10-amd64.ova
+      network:
+         1:
+            type: bridged
+            bridge: en1: Wi-Fi (AirPort)
+      setup: setup_db
+
+```
+
+```
+type: amazon
+amazon:
+   access_key: {{access-key}}
+   private_access_key: {{private-access-key}}
+   region: ec2.eu-west-1.amazonaws.com
+   zone: eu-west-1a
+   auth_key: default
+vms:
+   fe01:
+      ami: ami-c1aaabb5
+      type: m1.large
+      security_group: default
+      setup: setup_frontend
+   db01:
+      ami: ami-c1aaabb5
+      type: m1.large
+      security_group: default
+      setup: setup_db
+```
+
+* A new function to control boxes.
+
+```perl
+task "prepare_boxes", sub {
+   # this will create a defined boxes from the YAML file.
+   boxes "init";
+};
+
+task "stop_boxes", sub {
+   boxes stop => qw/box1 box2/;
+};
+
+task "start_boxes", sub {
+   boxes start => qw/box1 box2/;
+};
+```
