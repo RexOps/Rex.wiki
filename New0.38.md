@@ -1,7 +1,5 @@
 These things are new in (R)?ex Version 0.38. Download (R)?ex here: http://rexify.org/.
 
-!!! This version isn't released yet !!!
-
 # Common
 
 * added possibility to use local files as templates for rexify command
