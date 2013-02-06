@@ -31,6 +31,7 @@ You can define small tasks, chain tasks to batches, link them with servers or se
 * If you have some suggestions how to improve (R)?ex, just post an issue.
 
 ## Development
+* [[New in 0.39|New0.39]]
 * [[New in 0.38|New0.38]]
 * [[New in 0.37|New0.37]]
 * [[New in 0.36|New0.36]]
