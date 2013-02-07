@@ -5,6 +5,10 @@ These things are new in (R)?ex Version 0.39. Download (R)?ex here: http://rexify
 * new feature flag **exit_status** 
   This will return a non zero value on exit of rex if a task failed.
 
+```perl
+use Rex -feature => qw/exit_status/;
+```
+
 * rexify command now supports private module servers.
   You can create a configuration file in $HOME/.rex/config.yml
 
