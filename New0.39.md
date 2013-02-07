@@ -1,5 +1,7 @@
 These things are new in (R)?ex Version 0.39. Download (R)?ex here: http://rexify.org/.
 
+*** THIS VERSION ISN'T RELEASED YET ***
+
 # Common
 
 * new feature flag **exit_status** 
