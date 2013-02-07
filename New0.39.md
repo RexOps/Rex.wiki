@@ -45,3 +45,13 @@ task "checkit", "server1", sub {
 * Franky Van Liedekerke
 * Naveed Massjouni
 * Samuele Tognini
+
+# New Modules
+
+There are also some new cool modules on http://modules.rexify.org/. Many thanks to the Authors. 
+
+* http://modules.rexify.org/module/Rex::Webserver::nginx
+  A Module to manage your nginx webserver from Michel Kaeser 
+
+* http://modules.rexify.org/pod/Rex::Database::MySQL/file/Replication.pm
+  A module to create and manage MySQL Replication from Mike Tonks
