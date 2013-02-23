@@ -6,7 +6,7 @@ These things are new in (R)?ex Version 0.40. Download (R)?ex here: http://rexify
 
 ## Added basic cmdb interface.
 
-First CMDB module is based on YAML files.
+First CMDB module is based on YAML files. With this change there will be also a default environment under which rex runs. The default environment is named *drum roll* "default".
 
 ```perl
 use Cwd 'getcwd';
