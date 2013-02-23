@@ -110,3 +110,4 @@ source_global_profile TRUE;
 * refactored path calculation for upload(), file() and template() functions #103 and #101
 * export update_system sub - Ferenc Erki
 * Fixing regex which gets name interfaces - Fran Rodriguez
+* fixed dmidecode on openbsd
