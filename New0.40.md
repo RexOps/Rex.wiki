@@ -46,7 +46,7 @@ task "foo", sub {
 };
 ```
 
-If you're using Rex/Boxes you can set this option in our YAML file.
+If you're using Rex/Boxes you can set this option in your YAML file.
 
 ```
 type: VBox
