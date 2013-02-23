@@ -46,6 +46,22 @@ task "foo", sub {
 };
 ```
 
+If you're using Rex/Boxes you can set this option in our YAML file.
+
+```
+type: VBox
+vbox:
+   headless: true
+vms:
+   www01:
+      url: http://box.rexify.org/box/ubuntu-server-12.10-amd64.ova
+      network:
+         1:
+            type: bridged
+            bridge: eth0
+      setup: setup_frontend
+```
+
 ## INI Style group files
 
 from Franky Van Liedekerke
