@@ -45,3 +45,37 @@ task "foo", sub {
     vm start => "myvm";
 };
 ```
+
+## INI Style group files
+
+```
+; my group file
+[frontends]
+fe01
+fe02
+
+fe03
+fe04
+fe05
+
+# the backends
+[backends]
+be01
+be02
+;be03
+be04
+
+[db]
+db[01..02]
+```
+
+```perl
+use Rex::Group::Lookup::INI;
+
+groups_file "file.ini";
+```
+
+## Bugs
+
+* refactored sudo module for #98
+* refactored path calculation for upload(), file() and template() functions #103 and #101
