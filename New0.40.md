@@ -75,6 +75,17 @@ use Rex::Group::Lookup::INI;
 groups_file "file.ini";
 ```
 
+## Source Global /etc/profile
+
+There is now a new setting source_global_profile. This will source /etc/profile before every run() command.
+
+On some systems this is needed because the users profile (.bashrc or .bash_profile) doesn't source the global file. Before you use this function consider changing your .bashrc.
+
+```perl
+source_global_profile TRUE;
+```
+
+
 ## Bugs
 
 * refactored sudo module for #98
