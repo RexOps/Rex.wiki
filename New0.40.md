@@ -33,7 +33,7 @@ If it find the value for "vhosts" in one of these files it will return the value
 
 ## VirtualBox
 
-It is now possible to use VirtualBox in Headless mode.
+It is now possible to use VirtualBox in Headless mode. (MacOSX and Linux)
 
 ```perl
 set  virtualization => { 
