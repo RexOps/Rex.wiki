@@ -1,0 +1,47 @@
+These things are new in (R)?ex Version 0.40. Download (R)?ex here: http://rexify.org/.
+
+!!! This version isn't released yet !!!
+
+# Common
+
+## Added basic cmdb interface.
+
+First CMDB module is based on YAML files.
+
+```perl
+use Cwd 'getcwd';
+use Rex::CMDB;
+
+set cmdb => {
+   type => "YAML",
+   path => getcwd() . "/cmdb",
+};
+
+task "prepare", sub {
+   my $vhosts = get cmdb "vhosts";
+};
+```
+
+This will search the given cmdb path for the following files (in the named order):
+
+1. cmdb/$environment/$server.yml
+2. cmdb/$environment/default.yml
+3. cmdb/$server.yml
+4. cmdb/default.yml
+
+If it find the value for "vhosts" in one of these files it will return the value and exit the search.
+
+## VirtualBox
+
+It is now possible to use VirtualBox in Headless mode.
+
+```perl
+set  virtualization => { 
+   type => "VBox",
+   headless => TRUE
+};
+
+task "foo", sub {
+    vm start => "myvm";
+};
+```
