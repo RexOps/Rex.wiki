@@ -48,6 +48,8 @@ task "foo", sub {
 
 ## INI Style group files
 
+from Franky Van Liedekerke
+
 ```
 ; my group file
 [frontends]
@@ -88,5 +90,5 @@ source_global_profile TRUE;
 
 ## Bugs
 
-* refactored sudo module for #98
+* refactored sudo module for #98 - Dominik Schulz
 * refactored path calculation for upload(), file() and template() functions #103 and #101
