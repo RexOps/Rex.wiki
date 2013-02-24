@@ -1,6 +1,5 @@
 These things are new in (R)?ex Version 0.40. Download (R)?ex here: http://rexify.org/.
 
-!!! This version isn't released yet !!!
 
 # Common
 
