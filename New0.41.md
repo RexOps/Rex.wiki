@@ -26,7 +26,7 @@ task "prepare", "mysystem01", sub {
 ```
 * New sync module
 
-This module doesn't use rsync and so it works with sudo, too. And it is also possible to use it with templates. If a file should be used as a template, you have to name it somefile.ext**.tpl**.
+This module doesn't use rsync and so it works with sudo and windows, too. And it is also possible to use it with templates. If a file should be used as a template, you have to name it somefile.ext.tpl.
 
 ```perl
 task "prepare", "mysystem01", sub {
