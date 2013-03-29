@@ -55,6 +55,12 @@ task "prepare", "mysystem01", sub {
 
 * added Hardware::VirtInfo module #119 - Franky Van Liedekerke
 
+```perl
+use Data::Dumper;
+my %hw_info = Rex::Hardware->get(qw/VirtInfo/);
+print Dumper(\%hw_info);
+```
+
 * Refactored net_ssh2_exec() function - Peter H. Ezetta
 
 * Refactored local command execution to use IPC::Open3
