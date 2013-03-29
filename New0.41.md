@@ -55,10 +55,21 @@ task "prepare", "mysystem01", sub {
 
 * added Hardware::VirtInfo module #119 - Franky Van Liedekerke
 
+To get a list of all returned information:
 ```perl
 use Data::Dumper;
 my %hw_info = Rex::Hardware->get(qw/VirtInfo/);
 print Dumper(\%hw_info);
+```
+
+To get the hypervisor:
+```perl
+task "info", "mysystem01", sub {
+   my %hw_info = Rex::Hardware->get(qw/VirtInfo/);
+
+   say "Role: " . $hw_info{VirtInfo}->{virtualization_role};
+   say "Type: " . $hw_info{VirtInfo}->{virtualization_type};
+};
 ```
 
 * Refactored net_ssh2_exec() function - Peter H. Ezetta
