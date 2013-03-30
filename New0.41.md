@@ -71,6 +71,19 @@ task "info", "mysystem01", sub {
    say "Type: " . $hw_info{VirtInfo}->{virtualization_type};
 };
 ```
+* new keyword "case"
+
+```perl
+task "prepare", "myserver01", sub {
+   my $package = case operating_system, {
+                     Debian => "vim",
+                     CentOS => "vim-enhanced",
+                     default => "vim",
+                 };
+   
+   install $package;
+};
+```
 
 * Refactored net_ssh2_exec() function - Peter H. Ezetta
 
