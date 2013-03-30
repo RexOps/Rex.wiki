@@ -101,6 +101,17 @@ task "prepare", "myserver01", sub {
 
 * Cloud/Amazon: support multiple security groups - RenatoCRON
 
+```perl
+   $instance = cloud_instance create => {
+             image_id => "ami-5187bb25",
+             name     => "test01",
+             key      => "thekey",
+             zone     => "eu-west-1a",
+             type     => "m1.large",
+             security_groups => ["alltcpfoo", "default"],
+          };
+```
+
 # Documentation
 
 * Fix Pod about pubkey authentication - Joris
