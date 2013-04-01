@@ -1,7 +1,5 @@
 These things are new in (R)?ex Version 0.41. Download (R)?ex here: http://rexify.org/.
 
-!!! Rex 0.41 isn't released yet !!!
-
 # Common
 
 * Function to get the last output of a command that uses run() #104
