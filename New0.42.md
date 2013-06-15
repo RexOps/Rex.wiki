@@ -122,7 +122,7 @@ run "ls -l",
 * #123 - File manipulation speed for sed - liedekef
 * #133 - speed of delete_lines_matching function - liedekef
 * #135 #136 #137 - speed improvement for os detection - liedekef
-* #143 - speed of append_if_no_such_line
+* #143 - speed of append_if_no_such_line - liedekef
 
 # Bugfixs/Cleanups/Enhancements
 
