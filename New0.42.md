@@ -108,6 +108,15 @@ task "mytask", group => "memcache", sub {
 };
 ```
 
+#### cwd option for run command
+
+```perl
+run "ls -l",
+   cwd => "/home";
+```
+
+
+
 ### Speed improvements
 
 * #123 - File manipulation speed for sed - liedekef
@@ -115,11 +124,13 @@ task "mytask", group => "memcache", sub {
 * #135 #136 #137 - speed improvement for os detection - liedekef
 * #143 - speed of append_if_no_such_line
 
-# Bugfixes
+# Bugfixs/Cleanups/Enhancements
 
 * #115 - fixed the most possible things (sudo_without_sh flag)
-
-# Cleanups
-
 * removed blastwave package capabilities from solaris, because blastwave doesn't exists anymore
 * #129 - removed an unnecessary opendir call - liedekef
+* #148 - use equery for Rex::Pkg::Gentoo in get_installed, later replaced by #165 - tianon
+* #149 - updated most of Rsync with server-specific auth - tianon
+* #159 - don't execute a task if the defined group doesn't contain servers. There is a feature flag to disable this behavior (empty_groups)
+* #163 - Rex::Pkg::Gentoo: Fix separator character between package name and version
+* #165 - Rex::Pkg::Gentoo: Replace get_installed checking method
