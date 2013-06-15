@@ -10,6 +10,10 @@ As of this release it is possible to use Net::OpenSSH for the connection. With t
 
 To use Net::OpenSSH you have to set the connection type in your Rexfile.
 
+This fixes a long ago opened pull request #70.
+
+Thanks to chenryn.
+
 ```perl
 use Rex -feature => '0.42';
 
