@@ -21,6 +21,16 @@ task 'yourtask', 'yourserver', sub {
    say run 'uptime';
 };
 ```
+####  Kerberos authentication - chenryn
+
+If you want to use kerberos authentication you have to use Net::OpenSSH.
+
+```perl
+set connection => "OpenSSH";
+
+user "youruser";
+krb5_auth;
+```
 
 #### Custom user for sudo command
 
