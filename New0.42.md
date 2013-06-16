@@ -1,7 +1,5 @@
 These things are new in (R)?ex Version 0.42. Download (R)?ex here: http://rexify.org/.
 
-!!! 0.42 isn't released yet !!!
-
 # Common
 
 ####  Net::OpenSSH connection mode - chenryn
