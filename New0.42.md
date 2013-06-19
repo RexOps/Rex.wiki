@@ -140,5 +140,5 @@ run "ls -l",
 * #148 - use equery for Rex::Pkg::Gentoo in get_installed, later replaced by #165 - tianon
 * #149 - updated most of Rsync with server-specific auth - tianon
 * #159 - don't execute a task if the defined group doesn't contain servers. There is a feature flag to disable this behavior (empty_groups)
-* #163 - Rex::Pkg::Gentoo: Fix separator character between package name and version
-* #165 - Rex::Pkg::Gentoo: Replace get_installed checking method
+* #163 - Rex::Pkg::Gentoo: Fix separator character between package name and version - ferki
+* #165 - Rex::Pkg::Gentoo: Replace get_installed checking method - ferki
