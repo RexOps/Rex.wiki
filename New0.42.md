@@ -67,6 +67,7 @@ You have to use use_server_auth feature flag for this.
 ```perl
 # Rexfile
 use Rex -feature => [qw/use_server_auth/];
+use Rex::Group::Lookup::INI;
 groups_file('servergroups.ini');
 ```
 
