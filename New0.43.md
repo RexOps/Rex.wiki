@@ -2,11 +2,69 @@ These things are new in (R)?ex Version 0.43. Download (R)?ex here: http://rexify
 
 !!! This version isn't released yet !!!
 
+If you want to test the beta version, you can use the stage repository at http://stage.rex.linux-files.org/
+
 # Common
+
+#### Inventory Cache
+
+If you want to cache the inventory and to use this cache for subsequent rex calls, you can use the _REX_CACHE_TYPE_ environment variable.
+
+```bash
+REX_CACHE_TYPE=YAML rex $task
+```
+
+This will create a folder ".cache" and creates one cache-file for each host. If you want to use a different folder you can set the environment variable _REX_CACHE_PATH_.
+
+You can also set the cache type inside your _Rexfile_
+
+```perl
+# Rexfile
+
+user "root";
+password "...";
+cache "YAML";
+```
+
+It is also possible to create custom cache classes. For example if you want to save the inventory cache inside a datebase. Just take a look at the file _lib/Rex/Interface/Cache/YAML.pm_ to see how it is implemented.
+
+#### Reporting of Changes
+
+If you want to get a report of the changes Rex had done on your systems, you can use the new reporting feature.
+
+Currently not every Rex function gets monitored by this feature. But all important ones are.
+This feature will be extended with version 2 of rex.
+
+To activate the reporting you can use the environment variable _REX_REPORT_TYPE_ or use the _reporting_ feature inside your _Rexfile_.
+
+```bash
+REX_REPORT_TYPE=YAML rex the-task
+```
+
+Or, within the _Rexfile_
+
+```perl
+# Rexfile
+use Rex -feature => [qw/reporting/];
+reporting "YAML";
+```
+
+The YAML report will be created inside the directory _report_. If you want to use a different directory you can set it with a special variable.
+
+```perl
+use Rex -feature => [qw/reporting/];
+reporting "YAML";
+$Rex::Report::YAML::REPORT_PATH="/an/other/path";
+```
+
+It is also possible to create custom reporting classes. Just take a look at: https://github.com/RexIO/rex-io-reports/blob/master/rex/lib/Rex/Report/RexIO.pm 
 
 #### New cli commands to better integrate Rex into your Shell Scripts
 
 With these commands it is easy to use Rex from within a shell script.
+
+You can test these scripts by checking out the repository at: https://github.com/krimdomu/rex-shell-extension
+
 
 login to fe01.my.lan and execute uptime
 ```bash
