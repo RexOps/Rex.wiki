@@ -2,7 +2,7 @@ These things are new in (R)?ex Version 0.43. Download (R)?ex here: http://rexify
 
 !!! This version isn't released yet !!!
 
-If you want to test the beta version, you can use the stage repository at http://stage.rex.linux-files.org/
+If you want to test the beta version, you can use the stage repository at http://stage.rex.linux-files.org/ or checkout the 0.43 development branch.
 
 # Common
 
