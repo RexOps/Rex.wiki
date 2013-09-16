@@ -99,6 +99,11 @@ In a limited way, Rex now supports OpenWrt.
 
 rex will now only upload a file if it really changes and it will upload the file into a temporary file and rename it after the upload.
 
+* setting options for openssh connection mode
+
+```perl
+Rex::Config->set_openssh_opt(StrictHostKeyChecking => "no");
+```
 
 * set temporary directory - #166
 
