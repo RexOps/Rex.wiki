@@ -95,6 +95,11 @@ In a limited way, Rex now supports OpenWrt.
 
 #### Enhancements
 
+* atomic uploads - #220
+
+rex will now only upload a file if it really changes and it will upload the file into a temporary file and rename it after the upload.
+
+
 * set temporary directory - #166
 
 ```perl
@@ -114,8 +119,20 @@ task "mytask", "myserver", sub {
 
 * Turn "eval your Rexfile" into a debug message (aowi) - #186
 
+* yum operations are now silent by default - #214
+
+* rexify command to use proxy settings - #213, #231 (ajaxhelios)
+
+* added another Red Hat Enterprise flavor - #231 (ajaxhelios)
+
 #### Bugfixes
 
 * Support port with ranged hostnamed - #196
 
 * bug in sync_up module if used in modules - #206
+
+* Fix a typo in example code - #195 Boris Däppen
+
+* Zero values in crontab fields - #189 Ferenc Erki
+
+* zypper --no-gpg-checks option - #210
