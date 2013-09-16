@@ -1,4 +1,6 @@
-These things are new in (R)?ex Version 0.43. Download (R)?ex here: http://rexify.org/.
+These things are new in (R)?ex Version 0.43. 
+
+Download (R)?ex here: http://rexify.org/.
 
 
 # Common
