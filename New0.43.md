@@ -44,16 +44,16 @@ Or, within the _Rexfile_
 
 ```perl
 # Rexfile
-use Rex -feature => [qw/reporting/];
-report "YAML";
+use Rex -base;
+report -on => "YAML";
 ```
 
 The YAML report will be created inside the directory _report_. If you want to use a different directory you can set it with a special variable.
 
 ```perl
-use Rex -feature => [qw/reporting/];
-reporting "YAML";
-$Rex::Report::YAML::REPORT_PATH="/an/other/path";
+use Rex -base;
+report -on => "YAML";
+set report_path => "/path/to/";
 ```
 
 It is also possible to create custom reporting classes. Just take a look at: https://github.com/RexIO/rex-io-reports/blob/master/rex/lib/Rex/Report/RexIO.pm 
