@@ -45,7 +45,7 @@ Or, within the _Rexfile_
 ```perl
 # Rexfile
 use Rex -feature => [qw/reporting/];
-reporting "YAML";
+report "YAML";
 ```
 
 The YAML report will be created inside the directory _report_. If you want to use a different directory you can set it with a special variable.
