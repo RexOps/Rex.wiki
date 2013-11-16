@@ -45,7 +45,7 @@ my @return = run_batch "batchname", on => "192.168.3.56";
 
 * Added bulk_install() method for packages installing - #229 - jorisd
 
-* Added some hooks a central points in rex, so that it is possible to control the behaviour of rex in some points.
+* Added some hooks at central points in rex, so that it is possible to control the behaviour of rex in some points.
 
 For example:
 ```perl
