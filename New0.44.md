@@ -45,7 +45,35 @@ my @return = run_batch "batchname", on => "192.168.3.56";
 
 * Added bulk_install() method for packages installing - #229 - jorisd
 
+* Added some hooks a central points in rex, so that it is possible to control the behaviour of rex in some points.
 
+For example:
+```perl
+use Rex::Hook;
+use Data::Dumper;
+
+register_function_hooks {
+   before => {
+      file => sub {
+         print Dumper(\@_);
+         print "before file\n";
+         return;
+      },
+      create_user => sub {
+         print "before create_user\n";
+         die;
+      },
+   },
+   after => {
+      file => sub {
+         print "after file\n";
+      },
+      create_user => sub {
+         print "after create_user\n";
+      },
+   }
+};
+```
 
 # Bugfixes
 
