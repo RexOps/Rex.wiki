@@ -45,6 +45,8 @@ my @return = run_batch "batchname", on => "192.168.3.56";
 
 * Added bulk_install() method for packages installing - #229 - jorisd
 
+* Enable bulk_install for Gentoo and OpenWrt - #231 - ferki
+
 * Added some hooks at central points in rex, so that it is possible to control the behaviour of rex in some points.
 
 For example:
@@ -75,7 +77,96 @@ register_function_hooks {
 };
 ```
 
+* added on_change hook for sync_up/sync_down - #232
+
+```perl
+sync_up "files/", "/remote/folder", {
+   on_change => sub {
+      my (@changed_files) = @_;
+     # do something
+   };
+};
+```
+
+* Rex::Group::Lookup::Command - read hostnames from a command. - #233 - fanyeren
+
+```perl
+group "dbserver"   => lookup_command("cat ip.list | grep -v -E '^#'");
+```
+
+* Improve user and group management on OpenWrt - #242 - ferki
+
+* Add kernel module (un)loading support for OpenWrt - #243 - ferki
+
+* Add service status support for OpenWrt - #246 - ferki
+
+* make ssh read buffer configurable (for Net::SSH2 connections) - #247
+this will speedup the connection, but may break on older systems!
+
+```perl
+set rex_internals => {
+   read_buffer_size => 2000,
+};
+```
+
+* Add systemd service provider support for Gentoo - #250 - ferki
+
+* feature flag to deactivate path cleanup - #261
+
+```perl
+# Rexfile
+use Rex -feature => ['no_path_cleanup'];
+
+task prepare => sub {};
+```
+
+* feature flag to parse $HOME/.profile - #262
+
+```perl
+# Rexfile
+use Rex -feature => ['source_profile'];
+
+task prepare => sub {};
+```
+
+* Cloud::Amazon Check to make sure it is HASH before key look up - #263 - oneness
+
+* autodie feature if run() fail - #265
+
+```perl
+# Rexfile
+use Rex -feature => ['exec_autodie'];
+
+task "prepare", sub {
+   run "this-command-fails";
+};
+```
+
+
+
+
 # Bugfixes
+
+* Fix guestinfo for Gentoo - #236 - ferki
+
+* get_host can't find aliases - #239, #240 - jorisd, ferki
+
+* rsync get wrong user if using "auth for $task" - #252
+
+* Flag existing feature sudo_without_sh as found - #253 - gittex
+
+* Cleaned-Up Data module dependence - #254
+
+* iptables arguments needs quote if they are whitespaced - #257 - jorisd
+
+* add Pod encoding marker - #259 - sergeyromanov
+
+* "needs" doesn't know how to call tasks from the main Rexfile - #260
+
+* gathering alias network interfaces like eth0:0 - #264
+
+* Cron: Jobs can be duplicated - #269 - jorisd
+
 
 
 # Community Modules
@@ -94,3 +185,5 @@ This module creates a backup of a file before rex changes it.
     file "/etc/foo.conf", content => "new content\n";
  };
 ```
+
+* Rex::Commands::Pstree - Module to run pstree - fanyeren
