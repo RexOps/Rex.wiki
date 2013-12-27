@@ -4,6 +4,8 @@ These things are new in (R)?ex Version 0.44.
 
 # Common
 
+* Docker support (experimental) - #278 - chenryn
+
 * Format the output of say() - #155
 
 ```perl
