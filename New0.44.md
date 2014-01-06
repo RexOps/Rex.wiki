@@ -113,6 +113,8 @@ set rex_internals => {
 
 * Add systemd service provider support for Gentoo - #250 - ferki
 
+* Add systemd service provider support for Mageia - #282
+
 * feature flag to deactivate path cleanup - #261
 
 ```perl
