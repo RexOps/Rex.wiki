@@ -146,7 +146,7 @@ task "prepare", sub {
 };
 ```
 
-
+* added support for tcsh shell - #284
 
 
 # Bugfixes
