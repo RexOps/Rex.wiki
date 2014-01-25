@@ -171,6 +171,11 @@ task "prepare", sub {
 
 * Cron: Jobs can be duplicated - #269 - jorisd
 
+* FreeBSD: store netmask in dotted decimal format - #287 - andrejzverev
+
+* Uninitialized value in OpenSSH.pm - #290 - samuelet
+
+
 
 
 # Community Modules
