@@ -1,7 +1,5 @@
 These things are new in (R)?ex Version 0.44.
 
-!!! This version isn't released yet !!! 
-
 # Common
 
 * Docker support (experimental) - #278 - chenryn
