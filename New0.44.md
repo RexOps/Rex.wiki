@@ -194,3 +194,15 @@ This module creates a backup of a file before rex changes it.
 ```
 
 * Rex::Commands::Pstree - Module to run pstree - fanyeren
+
+# Package Repository
+
+This is the first release build with the new build system on build.rexify.org. Due to this fact some repository urls have changed.
+
+Repository URLs changed for:
+
+* Fedora
+* Mageia
+* OpenSuSE
+
+Please see http://www.rexify.org/get/ for the new URLs.
