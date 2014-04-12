@@ -14,7 +14,7 @@ These things are new in (R)?ex Version 0.45.
 
 * new options for the file() resource
 
-    * no_overwrite option for file() function.
+    * no_overwrite option for file() resource.
         If this option is set, the file will never be overwritten.
 
         ```perl
@@ -24,7 +24,8 @@ These things are new in (R)?ex Version 0.45.
           group        => "named",
           no_overwrite => TRUE;
         ```
-    * ensure _directory_ option for file() 
+    * ensure _directory_ option for file().
+
         If the _ensure_ option is set to _directory_ the file() resource will create a directory instead of a file
 
         ```perl
@@ -33,7 +34,8 @@ These things are new in (R)?ex Version 0.45.
           owner  => "named",
           group  => "named";
         ```
-    * allow array for file() function
+    * allow array for file() resource.
+
         This allow operations on multiple files without duplicating the code.
     
         ```perl
@@ -48,7 +50,8 @@ These things are new in (R)?ex Version 0.45.
 
 * new options for run() resource
 
-    * run() resource can now have a name
+    * run() resource can now have a name.
+
         This is needed for notifications, if a command should only be executed if notified.
 
         ```perl
@@ -60,7 +63,8 @@ These things are new in (R)?ex Version 0.45.
         notify "run", "kill-process-httpd";
         ```
 
-    * creates option for run() resource
+    * creates option for run() resource.
+
         This tell Rex that this command creates a special file. If this file is found, the command won't get executed anymore.
 
         ```perl
@@ -69,7 +73,8 @@ These things are new in (R)?ex Version 0.45.
           creates => "/var/lib/tftpboot/undionly.ipxe";
         ```
 
-    * only_if and unless option for run() resource
+    * only_if and unless option for run() resource.
+
         This will execute the command only if the command given will execute successfully (or terminate unsuccessfull).
 
         ```perl
@@ -78,7 +83,8 @@ These things are new in (R)?ex Version 0.45.
             unless  => "mysql -uroot dbschema -e 'SELECT id FROM os_template WHERE id=2' | grep -q 2";
         ```
     
-    * support for customized environments - #316 - andrejzverev
+    * support for customized environments. - #316 - andrejzverev
+
         It is now possible to add custom environment variables to the run() resource. 
 
         ```perl
@@ -89,7 +95,8 @@ These things are new in (R)?ex Version 0.45.
           };
         ```
 
-* added notifications for _run_ and _service_
+* added notifications for _run_ and _service_.
+
     run() and service() resource can now be notified to execute or restart a service.
 
     * services will notified at the end of the task.
@@ -103,7 +110,7 @@ These things are new in (R)?ex Version 0.45.
       on_change => sub { notify "service", "httpd"; };
     ```
 
-* pkg resource (replacement for install function)
+* pkg resource (replacement for install function).
 
     ```perl
     pkg "vim", ensure => "present";
@@ -112,7 +119,7 @@ These things are new in (R)?ex Version 0.45.
     pkg ["tftp-server", "wget"], ensure => "latest";
     ```
     
-* added account() resource (as replacement for create_user)
+* added account() resource (as replacement for create_user).
 
     ```perl
     account "krimdomu",
