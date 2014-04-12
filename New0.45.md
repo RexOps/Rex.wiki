@@ -15,6 +15,7 @@ These things are new in (R)?ex Version 0.45.
 * new options for the file() resource
 
     * no_overwrite option for file() resource.
+
         If this option is set, the file will never be overwritten.
 
         ```perl
