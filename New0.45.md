@@ -13,7 +13,7 @@ These things are new in (R)?ex Version 0.45.
         cloud_auth tenant_name => "tenant",
                    username    => "user",
                    password    => "password";
-        cloud_region http://openstack.domain.tld:5000/v2.0;
+        cloud_region "http://openstack.domain.tld:5000/v2.0";
         ```
 
     * creating volumes and vms
