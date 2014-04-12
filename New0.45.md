@@ -102,14 +102,14 @@ These things are new in (R)?ex Version 0.45.
 
     * services will notified at the end of the task.
 
-    ```perl
-    service "httpd", ensure => "running";
-    
-    # somewhere else in the code
-    file "/etc/httpd/httpd.conf",
-      content => template("templates/httpd.conf.tpl", %vars),
-      on_change => sub { notify "service", "httpd"; };
-    ```
+        ```perl
+        service "httpd", ensure => "running";
+        
+        # somewhere else in the code
+        file "/etc/httpd/httpd.conf",
+          content => template("templates/httpd.conf.tpl", %vars),
+          on_change => sub { notify "service", "httpd"; };
+        ```
 
 * pkg resource (replacement for install function).
 
