@@ -6,6 +6,35 @@ These things are new in (R)?ex Version 0.45.
 
 * OpenStack Support - Ferenc Erki
 
+    * authentication and endpoint
+
+        ```perl
+        cloud_service "OpenStack";
+        cloud_auth tenant_name => "tenant",
+                   username    => "user",
+                   password    => "password";
+        cloud_region http://openstack.domain.tld:5000/v2.0;
+        ```
+
+    * creating volumes and vms
+
+        ```perl
+        my $vol_id = cloud_volume create => { size => 1, zone => "nova", };
+      
+        my $instance = cloud_instance create => {
+          image_id => "ccd8bcab-8ad2-4744-8227-08279fab7a42",
+          name     => "ostack01",
+          plan_id  => 2,
+          volume   => $vol_id,
+        };
+        ```
+
+    * terminating an instance and removing the volume
+    
+        ```perl
+        cloud_instance terminate => $instance->{id};
+        cloud_volume delete => $vol_id;
+        ```
 * added cloud_image_list() function
 
 * added cloud_network() function to manage cloud networks if the provider supports it
