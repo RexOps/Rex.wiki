@@ -1,7 +1,5 @@
 These things are new in (R)?ex Version 0.45.
 
-!!! Not released yet !!!
-
 # Cloud
 
 * OpenStack Support - Ferenc Erki
