@@ -31,6 +31,7 @@ You can define small tasks, chain tasks to batches, link them with servers or se
 * If you have some suggestions how to improve (R)?ex, just post an issue.
 
 ## Development
+**Please note that all release notes from below have been cleaned up and moved to the [website](http://www.rexify.org/howtos/index.html#releases). This section is likely to be removed in the future.**
 * [[New in 0.45|New0.45]]
 * [[New in 0.44|New0.44]]
 * [[New in 0.43|New0.43]]
