@@ -33,6 +33,7 @@ This will not make the 0.x/1.x version obsolete. The 1.x version will be maintai
 * [boolean](https://metacpan.org/pod/boolean) for better boolean handling, especially for JSON/YAML
 * [perl5i](https://metacpan.org/pod/perl5i)
 * [true](https://metacpan.org/pod/true) for auto adding "1" to the end of files
+* [File::Rsync](https://metacpan.org/pod/File::Rsync) - see also [#35](https://github.com/RexOps/Rex/issues/35)
 
 # Goals
 
