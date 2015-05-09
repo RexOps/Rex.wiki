@@ -2,6 +2,8 @@
 
 You're all welcome to discuss this feature. Your whishes, your suggestions how to implement it, ...
 
+You can discuss this RFCs here: https://github.com/RexOps/Rex/issues/676
+
 
 Currently Rex supports only push method because there is no running agent on the remote systems that asks frequently a master server if it should do things.
 
