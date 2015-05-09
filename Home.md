@@ -32,4 +32,9 @@ You can define small tasks, chain tasks to batches, link them with servers or se
 
 ## Development
 You can find release notes on the [website](http://www.rexify.org/howtos/index.html#releases).
+
 * [[Roadmap|Roadmap]]
+
+### RFCs
+
+* [[Rex Server & Agent (Overlord & Drone)|Rex-Server-&-Agent-(Overlord-&-Drone)]]
