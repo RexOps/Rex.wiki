@@ -20,6 +20,9 @@
     - push it to the website repo, open a PR, and wait for CI/human feedback with the release note too
 
 1. When all is well, merge the PR to master and tag the release commit with the version (`git tag 1.7.0_01`)
+1. Build Rex with `dzil build`
+1. Check the build contents as needed
+1. Upload tarball to PAUSE
 1. Make sure to push the merge result _and_ the tag to GitHub
 1. Publish the release notes to the website
 1. Announce new release on the various channels
