@@ -1,7 +1,3 @@
-1. Update `CONTRIBUTORS`
-    - generate from git log => .mailmap?
-    - sort the results alphabetically
-
 1. Update `ChangeLog`
     - generate from git log with `misc/changelogger 'Release Manager' '<release.manager@email.example> 1.2.3_04`
     - review the results and clean up any noise coming from commit messages
