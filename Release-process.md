@@ -11,7 +11,7 @@
 1. Commit all generated changes with the commit message (`Release 1.8.2`)
 1. Tag the release commit with the version (`git tag 1.8.2`)
 
-## Build and upload method
+## [Alternative] Build and upload method
 
 1. Tag the release commit with the version (`git tag 1.8.0`)
 1. Build the release with `dzil build`.
