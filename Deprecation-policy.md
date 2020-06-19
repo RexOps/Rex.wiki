@@ -4,6 +4,7 @@ Rex is able to both _run on_ and _manage_ various operating systems. Supporting 
 
 - encourage industry best practices by actively supporting only the OS versions that are still maintained by their upstream
 - older OS versions _may_ be supported passively until they start causing problems (e.g. test suite failures)
+- unsupported versions should be declared as such in the build system (to help keeping the test results of services like CPAN Testers meaningful and tidy)
 
 If you still need to use Rex with an abandoned OS version for some reason, there are multiple options available:
 
