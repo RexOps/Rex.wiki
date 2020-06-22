@@ -19,3 +19,5 @@ Various features of Rex may be superseded by a newer implementation, or may get 
 - output a warning about the deprecation
 - suggest alternatives to consider
 - keep functioning properly if reasonably possible (but may be OK to fail if it's caused by external factors)
+
+Rex follows the [Dotted Semantic Versioning Specification](https://metacpan.org/pod/Version::Dotted::Semantic#Dotted-Semantic-Versioning-Specification), so a given deprecated feature stays available within the same major version, but may be dropped from the next major version.
