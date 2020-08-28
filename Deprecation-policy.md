@@ -21,3 +21,13 @@ Various features of Rex may be superseded by a newer implementation, or may get 
 - keep functioning properly if reasonably possible (but may be OK to fail if it's caused by external factors)
 
 Rex follows the [Dotted Semantic Versioning Specification](https://metacpan.org/pod/Version::Dotted::Semantic#Dotted-Semantic-Versioning-Specification), so a given deprecated feature stays available within the same major version, but may be dropped from the next major version.
+
+## Splitting modules out
+
+If a modules is decided to be split out of core, the following workflow could work for that:
+
+1. Ideally start showing warning about the planned splitting upon importing the module.
+1. Split out the module into its own repository.
+1. Publish it on CPAN with the same or higher version number.
+1. Remove it from Rex core, but add the split out version as a dependency.
+1. After a grace period with user warnings, drop it as a dependency if needed.
