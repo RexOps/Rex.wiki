@@ -28,3 +28,5 @@
     - mailing list
     - IRC
     - twitter
+    - reddit
+    - facebook
